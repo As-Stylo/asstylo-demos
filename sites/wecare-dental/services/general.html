@@ -7,24 +7,27 @@
 <title>عيادات وي كير لطب الأسنان — الخدمات</title>
 <meta name="description" content="عيادات وي كير لطب الأسنان — فرعين في الهانوفيل وسيدي بشر بالإسكندرية. ٤٫٩ من ٥ في ١١٣ تقييم على Google. مواعيد واتصال وواتساب.">
 <meta name="theme-color" content="#0b3b45">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0a2a33;
-  --ink-soft:#2f5560;
-  --teal:#0f6b74;
-  --teal-deep:#0b3b45;
-  --mint:#e6f5f1;
-  --mint-2:#c9ebe2;
-  --line:#dbe7e4;
-  --accent:#7fe3d0;
-  --accent-ink:#08313a;
-  --hero-1:#136a72;
-  --hero-2:#0b3b45;
-  --hero-3:#082a31;
-  --on-dark:#cfe8e3;
-  --on-dark-2:#9fd8cd;
-  --on-dark-3:#d8f7ee;
-  --glow:rgba(127,227,208,.22);
+  --ink:#121a20;
+  --ink-soft:#3a5467;
+  --teal:#aaa0b2;
+  --teal-deep:#725f82;
+  --mint:#f7f7f7;
+  --mint-2:#f7f7f7;
+  --line:#f7f7f7;
+  --accent:#c1ceb6;
+  --accent-ink:#2a1f0d;
+  --hero-1:#675b71;
+  --hero-2:#554b5d;
+  --hero-3:#433b4a;
+  --on-dark:#f7f7f7;
+  --on-dark-2:#f7f7f7;
+  --on-dark-3:#f7f7f7;
+  --glow:rgba(255,255,255,.10);
 }
 :root{
   --ink:#0a2a33;
@@ -345,6 +348,84 @@ section{padding:34px 0}
 .svc-card em{display:block;font-style:normal;font-size:13.5px;color:var(--ink-soft);margin-top:4px;line-height:1.6}
 .svc-card{align-items:center}
 .svc-card em{margin-inline-end:26px}
+
+/* ============ v2 design layer ============ */
+:root{
+  --font: "IBM Plex Sans Arabic", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --measure: 62ch;
+}
+body, button, input, select, textarea{font-family:var(--font)}
+h1,h2,h3,h4{letter-spacing:-.015em}
+
+/* hero v2 */
+.hero.v2{padding-top:14px}
+.hero.v2 .hero-card{background:linear-gradient(160deg,var(--hero-1),var(--hero-2) 60%,var(--hero-3));border-radius:22px;overflow:hidden}
+.hero.v2 .hero-inner{padding:30px 22px 26px}
+.hero.v2 .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.02em;color:var(--on-dark-2);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.hero.v2 h1{font-size:34px;line-height:1.18;font-weight:700;color:#fff;margin:0 0 12px}
+.hero.v2 .h1-sub{display:block;font-size:14px;font-weight:500;color:var(--on-dark-2);letter-spacing:.01em;margin-top:8px}
+.hero-lead{font-size:16.5px;line-height:1.8;color:var(--on-dark-3);max-width:46ch;margin:0 0 18px}
+.rating-line{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 20px;color:var(--on-dark-2);font-size:13px}
+.rating-line b{font-size:26px;font-weight:700;color:#fff;line-height:1}
+.rating-line span{font-size:12.5px}
+.hero.v2 .hero-branches{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);display:grid;gap:10px;list-style:none}
+.hero.v2 .hero-branches li{display:grid;gap:2px}
+.hero.v2 .hero-branches b{color:#fff;font-size:13.5px;font-weight:600}
+.hero.v2 .hero-branches span{color:var(--on-dark-2);font-size:12.5px;line-height:1.6}
+.hero.v2 .status{color:var(--on-dark-2);font-size:12.5px}
+
+/* proof bar */
+.proof-bar{background:var(--mint);border-block:1px solid var(--line)}
+.proof-bar .wrap{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;scrollbar-width:none}
+.proof-bar .wrap::-webkit-scrollbar{display:none}
+.proof-bar span{flex:0 0 auto;display:flex;align-items:baseline;gap:6px;font-size:12.5px;color:var(--ink-soft);border-inline-end:1px solid var(--line);padding-inline-end:12px}
+.proof-bar span:last-child{border:0}
+.proof-bar b{font-size:17px;font-weight:700;color:var(--ink)}
+
+/* numbered service rows */
+.svc-grid{counter-reset:svc;display:grid;gap:0;border-top:1px solid var(--line)}
+.svc-card{counter-increment:svc;display:grid!important;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;background:none!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:16px 2px!important;text-align:start}
+.svc-card::before{content:"0" counter(svc);font-size:12px;font-weight:600;color:var(--teal);opacity:.55;min-width:22px}
+.svc-card span{font-size:16.5px;font-weight:600;color:var(--ink)}
+.svc-card em{margin:2px 0 0!important;font-size:13px;color:var(--ink-soft)}
+.svc-card i{color:var(--teal);opacity:.7}
+.svc-card:hover{background:var(--mint)!important}
+
+@media (min-width:900px){
+  .hero.v2 .hero-inner{padding:44px 44px 40px}
+  .hero.v2 h1{font-size:44px}
+  .hero-lead{font-size:18px}
+  .svc-card span{font-size:18px}
+  .svc-card em{font-size:14px}
+}
+
+/* header + row fixes */
+.header-in{gap:10px}
+.brand{min-width:0}
+.brand-name{min-width:0}
+.brand-name b{white-space:nowrap;display:block;line-height:1.2}
+.brand-name span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:120px}
+.nav{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap}
+@media (max-width:480px){
+  .brand-name span{display:none}
+  .nav{gap:14px}
+  .nav a{font-size:13px}
+}
+.svc-card{grid-template-columns:22px 1fr 18px!important;grid-auto-flow:column}
+.svc-card em{grid-column:2}
+.svc-card i{grid-column:3;grid-row:1 / span 2;align-self:center}
+
+/* service rows: explicit grid areas */
+.svc-card{display:grid!important;
+  grid-template-columns:24px 1fr 18px;
+  grid-template-areas:"num name chev" "num desc chev";
+  column-gap:14px;row-gap:3px;align-items:start;padding:18px 2px!important}
+.svc-card::before{grid-area:num;align-self:start;padding-top:3px}
+.svc-card span{grid-area:name;font-size:16.5px;font-weight:600;line-height:1.35}
+.svc-card em{grid-area:desc;margin:0!important;font-size:13px;line-height:1.65}
+.svc-card i{grid-area:chev;align-self:center;justify-self:end}
 
 html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>

@@ -7,24 +7,27 @@
 <title>عيادات وي كير لطب الأسنان — الرئيسية</title>
 <meta name="description" content="عيادات وي كير لطب الأسنان — فرعين في الهانوفيل وسيدي بشر بالإسكندرية. ٤٫٩ من ٥ في ١١٣ تقييم على Google. مواعيد واتصال وواتساب.">
 <meta name="theme-color" content="#0b3b45">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0a2a33;
-  --ink-soft:#2f5560;
-  --teal:#0f6b74;
-  --teal-deep:#0b3b45;
-  --mint:#e6f5f1;
-  --mint-2:#c9ebe2;
-  --line:#dbe7e4;
-  --accent:#7fe3d0;
-  --accent-ink:#08313a;
-  --hero-1:#136a72;
-  --hero-2:#0b3b45;
-  --hero-3:#082a31;
-  --on-dark:#cfe8e3;
-  --on-dark-2:#9fd8cd;
-  --on-dark-3:#d8f7ee;
-  --glow:rgba(127,227,208,.22);
+  --ink:#121a20;
+  --ink-soft:#3a5467;
+  --teal:#aaa0b2;
+  --teal-deep:#725f82;
+  --mint:#f7f7f7;
+  --mint-2:#f7f7f7;
+  --line:#f7f7f7;
+  --accent:#c1ceb6;
+  --accent-ink:#2a1f0d;
+  --hero-1:#675b71;
+  --hero-2:#554b5d;
+  --hero-3:#433b4a;
+  --on-dark:#f7f7f7;
+  --on-dark-2:#f7f7f7;
+  --on-dark-3:#f7f7f7;
+  --glow:rgba(255,255,255,.10);
 }
 :root{
   --ink:#0a2a33;
@@ -346,6 +349,84 @@ section{padding:34px 0}
 .svc-card{align-items:center}
 .svc-card em{margin-inline-end:26px}
 
+/* ============ v2 design layer ============ */
+:root{
+  --font: "IBM Plex Sans Arabic", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --measure: 62ch;
+}
+body, button, input, select, textarea{font-family:var(--font)}
+h1,h2,h3,h4{letter-spacing:-.015em}
+
+/* hero v2 */
+.hero.v2{padding-top:14px}
+.hero.v2 .hero-card{background:linear-gradient(160deg,var(--hero-1),var(--hero-2) 60%,var(--hero-3));border-radius:22px;overflow:hidden}
+.hero.v2 .hero-inner{padding:30px 22px 26px}
+.hero.v2 .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.02em;color:var(--on-dark-2);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.hero.v2 h1{font-size:34px;line-height:1.18;font-weight:700;color:#fff;margin:0 0 12px}
+.hero.v2 .h1-sub{display:block;font-size:14px;font-weight:500;color:var(--on-dark-2);letter-spacing:.01em;margin-top:8px}
+.hero-lead{font-size:16.5px;line-height:1.8;color:var(--on-dark-3);max-width:46ch;margin:0 0 18px}
+.rating-line{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 20px;color:var(--on-dark-2);font-size:13px}
+.rating-line b{font-size:26px;font-weight:700;color:#fff;line-height:1}
+.rating-line span{font-size:12.5px}
+.hero.v2 .hero-branches{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);display:grid;gap:10px;list-style:none}
+.hero.v2 .hero-branches li{display:grid;gap:2px}
+.hero.v2 .hero-branches b{color:#fff;font-size:13.5px;font-weight:600}
+.hero.v2 .hero-branches span{color:var(--on-dark-2);font-size:12.5px;line-height:1.6}
+.hero.v2 .status{color:var(--on-dark-2);font-size:12.5px}
+
+/* proof bar */
+.proof-bar{background:var(--mint);border-block:1px solid var(--line)}
+.proof-bar .wrap{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;scrollbar-width:none}
+.proof-bar .wrap::-webkit-scrollbar{display:none}
+.proof-bar span{flex:0 0 auto;display:flex;align-items:baseline;gap:6px;font-size:12.5px;color:var(--ink-soft);border-inline-end:1px solid var(--line);padding-inline-end:12px}
+.proof-bar span:last-child{border:0}
+.proof-bar b{font-size:17px;font-weight:700;color:var(--ink)}
+
+/* numbered service rows */
+.svc-grid{counter-reset:svc;display:grid;gap:0;border-top:1px solid var(--line)}
+.svc-card{counter-increment:svc;display:grid!important;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;background:none!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:16px 2px!important;text-align:start}
+.svc-card::before{content:"0" counter(svc);font-size:12px;font-weight:600;color:var(--teal);opacity:.55;min-width:22px}
+.svc-card span{font-size:16.5px;font-weight:600;color:var(--ink)}
+.svc-card em{margin:2px 0 0!important;font-size:13px;color:var(--ink-soft)}
+.svc-card i{color:var(--teal);opacity:.7}
+.svc-card:hover{background:var(--mint)!important}
+
+@media (min-width:900px){
+  .hero.v2 .hero-inner{padding:44px 44px 40px}
+  .hero.v2 h1{font-size:44px}
+  .hero-lead{font-size:18px}
+  .svc-card span{font-size:18px}
+  .svc-card em{font-size:14px}
+}
+
+/* header + row fixes */
+.header-in{gap:10px}
+.brand{min-width:0}
+.brand-name{min-width:0}
+.brand-name b{white-space:nowrap;display:block;line-height:1.2}
+.brand-name span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:120px}
+.nav{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap}
+@media (max-width:480px){
+  .brand-name span{display:none}
+  .nav{gap:14px}
+  .nav a{font-size:13px}
+}
+.svc-card{grid-template-columns:22px 1fr 18px!important;grid-auto-flow:column}
+.svc-card em{grid-column:2}
+.svc-card i{grid-column:3;grid-row:1 / span 2;align-self:center}
+
+/* service rows: explicit grid areas */
+.svc-card{display:grid!important;
+  grid-template-columns:24px 1fr 18px;
+  grid-template-areas:"num name chev" "num desc chev";
+  column-gap:14px;row-gap:3px;align-items:start;padding:18px 2px!important}
+.svc-card::before{grid-area:num;align-self:start;padding-top:3px}
+.svc-card span{grid-area:name;font-size:16.5px;font-weight:600;line-height:1.35}
+.svc-card em{grid-area:desc;margin:0!important;font-size:13px;line-height:1.65}
+.svc-card i{grid-area:chev;align-self:center;justify-self:end}
+
 html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>
 </head>
@@ -364,20 +445,16 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
   </div>
   <div class="mnav"><div class="wrap mnav-in"><a href="index.html" class="active">الرئيسية</a><a href="about.html">عن العيادة</a><a href="services.html">الخدمات</a><a href="reviews.html">آراء المرضى</a><a href="book.html">احجز</a><a href="contact.html">اتصل بنا</a></div></div>
 </header><main class="page-main">
-    <section class="hero"><div class="wrap"><div class="hero-card"><div class="hero-inner">
+    <section class="hero v2"><div class="wrap"><div class="hero-card"><div class="hero-inner">
       <span class="eyebrow">الهانوفيل والفسحة، الإسكندرية</span>
-      <h1>عيادات وي كير لطب الأسنان<span>WeCare Dental Clinics</span></h1>
-      <a class="proof-pill" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">
-      <span class="proof-num">٤.٩</span>
-      <span class="proof-meta"><span class="proof-stars" dir="ltr">★★★★★</span>
-      <span class="proof-cap">١١٣ تقييم على Google</span></span></a>
-      <figure class="hero-quote"><blockquote>بصراحة من أحسن عيادات الأسنان اللي روحتها في اسكندرية. من أول الاستقبال ذوق جداً والمواعيد مظبوطة، والعيادة نضيفة ومعقمة جداً</blockquote>
-        <figcaption><b>حسين محمود</b><span>قبل شهر</span></figcaption></figure>
-      <p class="lead">عيادة أسنان بفرعين في الإسكندرية — ٤٫٩ من ٥ في ١١٣ تقييم على Google.</p>
-      <ul class="hero-branches"><li><b>فرع الهانوفيل (العجمي)</b><span>شارع إسكندرية–مطروح، فوق الشناوي للموبايلات</span></li><li><b>فرع سيدي بشر (الفسحة)</b><span>أمام محطة الترام، برج القاضي الفاضل</span></li></ul>
+      <h1>عيادات وي كير لطب الأسنان<span class="h1-sub">WeCare Dental Clinics</span></h1>
+      <p class="lead hero-lead">أسنان بتتظبط من أول زيارة، ومواعيد مسائية تناسب شغلك.</p>
+      <p class="rating-line"><b>٤.٩</b>★★★★☆<span>١١٣ تقييم على Google</span></p>
       <div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">اتصل · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">واتساب</a></div>
       <div class="status"><span class="dot"></span><span>السبت–الأربعاء ٥م–١١م</span></div>
+      <ul class="hero-branches"><li><b>فرع الهانوفيل (العجمي)</b><span>شارع إسكندرية–مطروح، فوق الشناوي للموبايلات</span></li><li><b>فرع سيدي بشر (الفسحة)</b><span>أمام محطة الترام، برج القاضي الفاضل</span></li></ul>
     </div></div></div></section>
+    <div class="proof-bar"><div class="wrap"><span><b>٤.٩</b>التقييم</span><span><b>١١٣</b>تقييم</span><span><b>٢</b>فرعين</span><span><b>السبت–الأربعاء ٥م–١١م</b></span></div></div>
     <section class="sec"><div class="wrap"><div class="section-head"><span class="kicker">الخدمات</span><h2>إيه اللي بنعمله</h2></div><div class="svc-grid"><a class="svc-card" href="services/general.html"><span>طب أسنان عام</span><em>كشف كامل، خطة مكتوبة، وقرار بيدك.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/fillings.html"><span>حشوات</span><em>بنشيل التسوس ونرجع الضرس يشتغل في جلسة واحدة.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/crowns.html"><span>تركيبات</span><em>غطاء على مقاس الضرس لما الحشو مش كفاية.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/surgery.html"><span>جراحة الفم والأسنان</span><em>خلع وجراحة بعد أشعة، وبتعليمات واضحة بعدها.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/sterilisation.html"><span>التعقيم والنظافة</span><em>كيس مقفول بيتفتح قدامك قبل كل جلسة.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a></div></div></section>
     <section class="sec alt"><div class="wrap"><div class="section-head"><span class="kicker">العيادات</span><h2>فين تلاقينا</h2></div><div class="branch-grid"><article class="branch">
         <h3>فرع الهانوفيل (العجمي)</h3>
@@ -433,20 +510,16 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
   </div>
   <div class="mnav"><div class="wrap mnav-in"><a href="index.html?lang=en" class="active">Home</a><a href="about.html?lang=en">About</a><a href="services.html?lang=en">Services</a><a href="reviews.html?lang=en">Reviews</a><a href="book.html?lang=en">Book</a><a href="contact.html?lang=en">Contact</a></div></div>
 </header><main class="page-main">
-    <section class="hero"><div class="wrap"><div class="hero-card"><div class="hero-inner">
+    <section class="hero v2"><div class="wrap"><div class="hero-card"><div class="hero-inner">
       <span class="eyebrow">Hanoville &amp; Fesha, Alexandria</span>
-      <h1>WeCare Dental Clinics<span>عيادات وي كير لطب الأسنان</span></h1>
-      <a class="proof-pill" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">
-      <span class="proof-num">4.9</span>
-      <span class="proof-meta"><span class="proof-stars" dir="ltr">★★★★★</span>
-      <span class="proof-cap">113 reviews on Google</span></span></a>
-      <figure class="hero-quote"><blockquote>Honestly one of the best dental clinics I have been to in Alexandria. From reception onwards everyone was very kind, appointments run on time, and the clinic is clean and very well sterilised.</blockquote>
-        <figcaption><b>حسين محمود</b><span>a month ago</span></figcaption></figure>
-      <p class="lead">A dental clinic with two branches in Alexandria — 4.9 out of 5 from 113 Google reviews.</p>
-      <ul class="hero-branches"><li><b>Hanoville branch (Agami)</b><span>Alexandria–Matrouh Rd, above El Shennawy Mobiles</span></li><li><b>Sidi Bishr branch (Fesha)</b><span>Opposite the tram station, El Kady El Fadel tower</span></li></ul>
+      <h1>WeCare Dental Clinics<span class="h1-sub">عيادات وي كير لطب الأسنان</span></h1>
+      <p class="lead hero-lead">Dentistry done right the first time, with evening hours that fit your day.</p>
+      <p class="rating-line"><b>4.9</b>★★★★☆<span>113 reviews on Google</span></p>
       <div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">Call · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">WhatsApp</a></div>
       <div class="status"><span class="dot"></span><span>Sat–Wed, 5pm–11pm</span></div>
+      <ul class="hero-branches"><li><b>Hanoville branch (Agami)</b><span>Alexandria–Matrouh Rd, above El Shennawy Mobiles</span></li><li><b>Sidi Bishr branch (Fesha)</b><span>Opposite the tram station, El Kady El Fadel tower</span></li></ul>
     </div></div></div></section>
+    <div class="proof-bar"><div class="wrap"><span><b>4.9</b>rating</span><span><b>113</b>reviews</span><span><b>2</b>branches</span><span><b>Sat–Wed, 5pm–11pm</b></span></div></div>
     <section class="sec"><div class="wrap"><div class="section-head"><span class="kicker">Services</span><h2>What we do</h2></div><div class="svc-grid"><a class="svc-card" href="services/general.html?lang=en"><span>General dentistry</span><em>A full check, a written plan, and the decision stays yours.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/fillings.html?lang=en"><span>Fillings</span><em>Decay out, the tooth working again, usually in one visit.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/crowns.html?lang=en"><span>Crowns and prosthetics</span><em>A cap made for the tooth when a filling is not enough.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/surgery.html?lang=en"><span>Oral surgery</span><em>Extraction and surgery after an X-ray, with clear aftercare.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a><a class="svc-card" href="services/sterilisation.html?lang=en"><span>Sterilisation and hygiene</span><em>A sealed pouch opened in front of you before every visit.</em><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></i></a></div></div></section>
     <section class="sec alt"><div class="wrap"><div class="section-head"><span class="kicker">Branches</span><h2>Where to find us</h2></div><div class="branch-grid"><article class="branch">
         <h3>Hanoville branch (Agami)</h3>
