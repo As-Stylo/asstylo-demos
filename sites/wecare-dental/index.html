@@ -427,6 +427,31 @@ h1,h2,h3,h4{letter-spacing:-.015em}
 .svc-card em{grid-area:desc;margin:0!important;font-size:13px;line-height:1.65}
 .svc-card i{grid-area:chev;align-self:center;justify-self:end}
 
+/* ============ layout variants ============ */
+/* light: bright, clean, numerals first — clinics, labs */
+.layout-light .hero-card{background:linear-gradient(180deg,#fff,var(--mint))!important;border:1px solid var(--line)}
+.layout-light h1{color:var(--ink)!important}
+.layout-light .h1-sub{color:var(--ink-soft)!important}
+.layout-light .eyebrow{color:var(--teal)!important;border-color:var(--line)!important;background:#fff}
+.layout-light .hero-lead{color:var(--ink-soft)!important}
+.layout-light .rating-line{color:var(--ink-soft)!important}
+.layout-light .rating-line b{color:var(--teal-deep)!important;font-size:44px!important;font-weight:700}
+.layout-light .rating-line span{color:var(--ink-soft)!important}
+.layout-light .hero-branches{border-top-color:var(--line)!important}
+.layout-light .hero-branches b{color:var(--ink)!important}
+.layout-light .hero-branches span{color:var(--ink-soft)!important}
+.layout-light .status{color:var(--ink-soft)!important}
+.layout-light .btn-primary{background:var(--teal-deep)!important;color:#fff!important}
+
+/* bold: full-bleed dark, oversized type — garages, trades */
+.layout-bold .hero-card{border-radius:0!important;background:var(--ink)!important;margin-inline:-16px}
+.layout-bold .hero-inner{padding:34px 20px 30px!important}
+.layout-bold h1{font-size:40px!important;line-height:1.05!important;letter-spacing:-.03em!important}
+.layout-bold .hero-lead{font-size:17px!important;color:#fff!important;opacity:.85}
+.layout-bold .eyebrow{background:var(--accent)!important;color:var(--accent-ink)!important;border:0!important;font-weight:700!important}
+.layout-bold .rating-line b{font-size:32px!important;color:var(--accent)!important}
+@media (min-width:900px){.layout-bold h1{font-size:60px!important}}
+
 html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>
 </head>
@@ -445,7 +470,7 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
   </div>
   <div class="mnav"><div class="wrap mnav-in"><a href="index.html" class="active">الرئيسية</a><a href="about.html">عن العيادة</a><a href="services.html">الخدمات</a><a href="reviews.html">آراء المرضى</a><a href="book.html">احجز</a><a href="contact.html">اتصل بنا</a></div></div>
 </header><main class="page-main">
-    <section class="hero v2"><div class="wrap"><div class="hero-card"><div class="hero-inner">
+    <section class="hero v2 layout-light"><div class="wrap"><div class="hero-card"><div class="hero-inner">
       <span class="eyebrow">الهانوفيل والفسحة، الإسكندرية</span>
       <h1>عيادات وي كير لطب الأسنان<span class="h1-sub">WeCare Dental Clinics</span></h1>
       <p class="lead hero-lead">أسنان بتتظبط من أول زيارة، ومواعيد مسائية تناسب شغلك.</p>
@@ -510,7 +535,7 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
   </div>
   <div class="mnav"><div class="wrap mnav-in"><a href="index.html?lang=en" class="active">Home</a><a href="about.html?lang=en">About</a><a href="services.html?lang=en">Services</a><a href="reviews.html?lang=en">Reviews</a><a href="book.html?lang=en">Book</a><a href="contact.html?lang=en">Contact</a></div></div>
 </header><main class="page-main">
-    <section class="hero v2"><div class="wrap"><div class="hero-card"><div class="hero-inner">
+    <section class="hero v2 layout-light"><div class="wrap"><div class="hero-card"><div class="hero-inner">
       <span class="eyebrow">Hanoville &amp; Fesha, Alexandria</span>
       <h1>WeCare Dental Clinics<span class="h1-sub">عيادات وي كير لطب الأسنان</span></h1>
       <p class="lead hero-lead">Dentistry done right the first time, with evening hours that fit your day.</p>
