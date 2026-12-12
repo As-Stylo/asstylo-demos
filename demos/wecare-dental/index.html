@@ -1,15 +1,14 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عيادات وي كير لطب الأسنان — العجمي — الهانوفيل، الإسكندرية</title>
+<title>عيادات وي كير لطب الأسنان — الهانوفيل والفسحة، الإسكندرية</title>
+<meta name="description" content="عيادات وي كير لطب الأسنان — فرعين في الهانوفيل وسيدي بشر بالإسكندرية. ٤٫٩ من ٥ في ١١٣ تقييم على Google. مواعيد واتصال وواتساب.">
 <meta name="theme-color" content="#0b3b45">
-<meta name="description" content="عيادة أسنان في الهانوفيل، بنستقبل المرضى من السبت للأربعاء، من ٥ مساءً لحد ١١ مساءً. معاد واحد بيتحدد لك، وبنشرحلك حالتك قبل ما نبدأ.">
-<meta property="og:title" content="عيادات وي كير لطب الأسنان">
-<meta property="og:description" content="عيادة أسنان في الهانوفيل، بنستقبل المرضى من السبت للأربعاء، من ٥ مساءً لحد ١١ مساءً. معاد واحد بيتحدد لك، وبنشرحلك حالتك قبل ما نبدأ.">
+<meta property="og:title" content="عيادات وي كير لطب الأسنان — الهانوفيل والفسحة، الإسكندرية">
+<meta property="og:description" content="عيادات وي كير لطب الأسنان — فرعين في الهانوفيل وسيدي بشر بالإسكندرية. ٤٫٩ من ٥ في ١١٣ تقييم على Google. مواعيد واتصال وواتساب.">
 <meta property="og:type" content="website">
-<link rel="icon" href="">
 <style>
 :root{
   --ink:#0a2a33;
@@ -18,10 +17,7 @@
   --teal-deep:#0b3b45;
   --mint:#e6f5f1;
   --mint-2:#c9ebe2;
-  --sand:#f7f9f8;
   --line:#dbe7e4;
-  --white:#fff;
-  --wa:#25a85a;
   --accent:#7fe3d0;
   --accent-ink:#08313a;
   --hero-1:#136a72;
@@ -31,9 +27,6 @@
   --on-dark-2:#9fd8cd;
   --on-dark-3:#d8f7ee;
   --glow:rgba(127,227,208,.22);
-  --radius:20px;
-  --shadow:0 10px 30px rgba(10,42,51,.08);
-  --font:"Noto Sans Arabic","SF Arabic","Segoe UI",Tahoma,Arial,sans-serif;
 }
 :root{
   --ink:#0a2a33;
@@ -220,256 +213,438 @@ section{padding:34px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.svc-grid{display:grid;gap:10px;grid-template-columns:1fr}
-.svc{display:flex;align-items:center;gap:11px;border:1px solid var(--line);border-radius:14px;padding:13px 14px;font-weight:600;font-size:15px;background:#fff}
-.svc svg{width:20px;height:20px;flex:0 0 20px;color:var(--teal)}
-.hero-sub{display:block;font-size:15px;font-weight:500;color:#9fd8cd;margin-top:6px;letter-spacing:.06em}
-.offer-card{background:var(--sand);border:1px solid var(--line)}
-.offer-list{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px}
-.offer-list li{display:grid;grid-template-columns:1fr;gap:2px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-@media(min-width:640px){.offer-list li{grid-template-columns:auto 1fr;gap:10px;align-items:baseline}}
-.offer-list b{color:var(--teal-deep);font-size:15px;display:block}
-.offer-list span{color:var(--ink-soft);font-size:14.5px}
-.offer-foot{margin-top:14px;font-size:14px;color:var(--ink-soft)}
-@media(min-width:640px){.svc-grid{grid-template-columns:1fr 1fr}}
+/* ---- v2: bilingual, proof-first ---- */
+.head-right{display:flex;align-items:center;gap:8px;margin-inline-start:auto}
+.lang-btn{background:#fff;border:1.5px solid var(--line);color:var(--teal-deep);font-family:var(--font);font-weight:700;font-size:13.5px;padding:9px 13px;border-radius:999px;cursor:pointer;min-height:40px}
+.lang-btn:hover{border-color:var(--teal)}
+.call-btn span{white-space:nowrap}
+.proof-pill{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 14px;margin-top:14px;text-decoration:none;color:#fff}
+.proof-num{font-size:30px;font-weight:800;line-height:1;color:#fff}
+.proof-meta{display:flex;flex-direction:column;line-height:1.35}
+.proof-stars{color:#ffc857;font-size:13px;letter-spacing:2px}
+.proof-cap{font-size:12.5px;color:var(--on-dark)}
+.hero-quote{margin:16px 0 0;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:15px 16px;position:relative}
+.hero-quote blockquote{margin:0;font-size:15.5px;line-height:1.7}
+.hero-quote figcaption{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px;font-size:12.5px;color:var(--ink-soft)}
+.hero-quote figcaption b{color:var(--teal-deep);font-size:13.5px}
+.q-stars{color:#e0a51f;letter-spacing:1px;font-size:12px}
+.hero-branches{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.hero-branches li{display:flex;gap:9px;align-items:baseline;font-size:14px;color:var(--on-dark);border-inline-start:2px solid var(--accent);padding-inline-start:10px}
+.hero-branches b{color:#fff;font-size:14.5px;white-space:nowrap}
+.status-hours{margin-inline-start:auto;font-size:12.5px;color:var(--on-dark-2)}
+.branch-grid{display:grid;gap:12px}
+.branch{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;box-shadow:var(--shadow)}
+.branch h3{font-size:18px;font-weight:800;color:var(--teal-deep)}
+.branch-addr{font-size:15px;color:var(--ink-soft);margin-top:6px}
+.branch-note,.branch-hrs{font-size:13.5px;color:var(--teal);margin-top:6px;font-weight:600}
+.branch-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btn-sm{min-height:44px;font-size:14.5px;padding:0 16px;border-radius:12px}
+.btn-ghost-dark{background:var(--mint);color:var(--teal-deep)}
+.about-card{background:var(--sand)}
+.about-text{font-size:16px;line-height:1.85}
+.note-src{font-size:12.5px;color:#7b959b;margin-top:14px;line-height:1.7}
+.rev-grid{display:grid;gap:12px;margin-top:16px}
+.rev{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.rev-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.rev-head b{font-size:15px;color:var(--teal-deep)}
+.rev-when{font-size:12.5px;color:#7b959b}
+.rev-stars{color:#e0a51f;letter-spacing:2px;font-size:12px;display:block;margin-top:2px}
+.rev-text{font-size:15px;line-height:1.8;margin-top:8px;color:var(--ink)}
+.tr-tag{font-size:11.5px;color:#7b959b;font-style:normal;border:1px solid var(--line);border-radius:999px;padding:1px 7px;margin-inline-start:4px;white-space:nowrap}
+@media(min-width:640px){.branch-grid,.rev-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.rev-grid{grid-template-columns:1fr 1fr}.head-right{margin-inline-start:0}.nav{display:none}}
+
+/* ---- v2 tighten ---- */
+.brand-name span{max-width:118px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero{padding:14px 0 6px}
+.hero-card{padding:24px 20px 22px;border-radius:22px}
+.hero h1{font-size:26px;margin-top:10px}
+.hero h1 span{font-size:13.5px;margin-top:3px}
+.eyebrow{font-size:12px;padding:5px 11px}
+.proof-pill{margin-top:12px;padding:9px 13px}
+.hero-quote{margin-top:12px;padding:13px 14px}
+.hero-quote blockquote{font-size:15px;line-height:1.65}
+.hero-branches{margin-top:13px;gap:6px}
+.hero-branches li{font-size:13.5px}
+.hero-cta{margin-top:15px;grid-template-columns:1fr 1fr;gap:8px}
+.hero-cta .btn{font-size:14.5px;padding:0 12px;min-height:48px}
+.hero-cta .btn span{display:none}
+.status{margin-top:14px;padding-top:12px;font-size:13px}
+
+/* ---- v2 mobile header + branch lines ---- */
+@media(max-width:639px){.call-btn span{display:none}.call-btn{padding:11px 13px}.header-in{gap:8px}}
+.hero-branches li{display:block}
+.hero-branches b{display:block}
+.hero-branches span{display:block;font-size:13px;color:var(--on-dark-2);margin-top:1px}
+
+html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>
 </head>
 <body>
-<a class="skip" href="#hours">تخطَّ إلى المواعيد</a>
+<div class="page" data-page="ar" lang="ar" dir="rtl">
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="#top" aria-label="وي كير">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-      </span>
-      <span class="brand-name"><b>وي كير</b><span>WeCare Dental Clinics</span></span>
+    <a class="brand" href="#top" aria-label="عيادات وي كير لطب الأسنان">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      <span class="brand-name"><b>وي كير</b><span>الهانوفيل · الفسحة</span></span>
     </a>
-    <nav class="nav" aria-label="روابط الصفحة"><a href="#hours">المواعيد</a><a href="#place">المكان</a><a href="#contact">احجز معادك</a></nav>
-    <a class="call-btn" href="tel:+201503080822">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
-      <span dir="ltr">015 03080822</span>
-    </a>
+    <div class="head-right">
+      <button class="lang-btn" type="button" data-setlang="en" aria-label="English">English</button>
+      <a class="call-btn" href="tel:+201503080822"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg><span dir="ltr">015 03080822</span></a>
+    </div>
   </div>
 </header>
 <main id="top">
   <section class="hero">
     <div class="wrap">
       <div class="hero-card">
-        <svg class="hero-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
         <div class="hero-inner">
-          <span class="eyebrow">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-            العجمي — الهانوفيل، الإسكندرية
-          </span>
-          <h1>عيادات وي كير لطب الأسنان<span class="hero-sub">WeCare Dental Clinics</span></h1>
-          <p class="lead">عيادة أسنان في الهانوفيل، بنستقبل المرضى من السبت للأربعاء، من ٥ مساءً لحد ١١ مساءً. معاد واحد بيتحدد لك، وبنشرحلك حالتك قبل ما نبدأ.</p>
-          <a class="rating" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">
-            <span class="stars" aria-hidden="true">★★★★★</span>
-            <b>٤.٩</b>
-            <span class="muted">· ١١٣ تقييم على Google</span>
-          </a>
+          <span class="eyebrow">الهانوفيل والفسحة، الإسكندرية</span>
+          <h1>عيادات وي كير لطب الأسنان<span>WeCare Dental Clinics</span></h1>
+          <a class="proof-pill" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">
+        <span class="proof-num">٤.٩</span>
+        <span class="proof-meta"><span class="proof-stars" dir="ltr">★★★★★</span>
+        <span class="proof-cap">١١٣ تقييم على Google</span></span>
+      </a>
+          <figure class="hero-quote">
+        <blockquote>بصراحة من أحسن عيادات الأسنان اللي روحتها في اسكندرية. من أول الاستقبال ذوق جداً والمواعيد مظبوطة، والعيادة نضيفة ومعقمة جداً</blockquote>
+        <figcaption><b>حسين محمود</b><span>قبل شهر · <span class="q-stars" dir="ltr">★★★★★</span></span></figcaption>
+      </figure>
+          <p class="lead">عيادة أسنان بفرعين في الإسكندرية — ٤٫٩ من ٥ في ١١٣ تقييم على Google.</p>
+          <ul class="hero-branches"><li><b>فرع الهانوفيل (العجمي)</b><span>شارع إسكندرية–مطروح، فوق الشناوي للموبايلات</span></li><li><b>فرع سيدي بشر (الفسحة)</b><span>أمام محطة الترام، برج القاضي الفاضل</span></li></ul>
           <div class="hero-cta">
-            <a class="btn btn-call" href="tel:+201503080822">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
-              اتصل بينا دلوقتي
-            </a>
-            <a class="btn btn-wa" href="https://wa.me/201503080822?text=السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4zm-3 4.3c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2 0 1.2.9 2.4 1 2.5.1.2 1.6 2.6 4 3.5 2 .8 2.4.6 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.5-.6-.5z"/></svg>
-              احجز على واتساب
-            </a>
+            <a class="btn btn-call" href="tel:+201503080822"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>اتصل بينا · <span dir="ltr">015 03080822</span></a>
+            <a class="btn btn-wa" href="https://wa.me/201503080822?text=السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4zm-3 4.3c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2 0 1.2.9 2.4 1 2.5.1.2 1.6 2.6 4 3.5 2 .8 2.4.6 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.5-.6-.5z"/></svg>احجز على واتساب</a>
           </div>
-          <div class="status"><span class="dot" id="statusDot" aria-hidden="true"></span><span id="statusText"></span></div>
+          <div class="status"><span class="dot" id="dot-ar"></span><span id="st-ar">…</span><span class="status-hours">السبت–الأربعاء ٥م–١١م</span></div>
         </div>
       </div>
+    </div>
+  </section>
+  <section id="branches">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">العيادات</span><h2>فين تلاقينا</h2></div>
+      <div class="branch-grid"><article class="branch">
+        <h3>فرع الهانوفيل (العجمي)</h3>
+        <p class="branch-addr">شارع إسكندرية مطروح الرئيسي، فوق الشناوي للموبايلات، الهانوفيل، العجمي، الإسكندرية</p>
+        
+        <p class="branch-hrs">السبت للأربعاء، ٥م – ١١م</p>
+        <div class="branch-actions">
+          <a class="btn btn-sm btn-outline" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">الطريق</a>
+          <a class="btn btn-sm btn-ghost-dark" href="tel:+201503080822"><span dir="ltr">015 03080822</span></a>
+        </div>
+      </article><article class="branch">
+        <h3>فرع سيدي بشر (الفسحة)</h3>
+        <p class="branch-addr">أمام محطة الترام، برج القاضي الفاضل، سيدي بشر، الإسكندرية ٢١٩٢٨</p>
+        <p class="branch-note">المواعيد على التليفون</p>
+        
+        <div class="branch-actions">
+          <a class="btn btn-sm btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A%20%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%84%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%B4%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener">الطريق</a>
+          <a class="btn btn-sm btn-ghost-dark" href="tel:+201503080822"><span dir="ltr">015 03080822</span></a>
+        </div>
+      </article></div>
     </div>
   </section>
   <section id="hours">
-    <div class="wrap">
-      <div class="two-col">
-        <div>
-          <div class="section-head">
-            <span class="kicker">مواعيد العمل</span>
-            <h2>بنفتح بالليل، من السبت للأربعاء</h2>
-            <p>كل المواعيد مسائية. · الخميس والجمعة مقفول</p>
-          </div>
-          <div class="card">
-            <ul class="hours-list" id="hoursList"><li data-day="6"><span class="day">السبت</span><span class="time">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="0"><span class="day">الأحد</span><span class="time">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="1"><span class="day">الاثنين</span><span class="time">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="2"><span class="day">الثلاثاء</span><span class="time">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="3"><span class="day">الأربعاء</span><span class="time">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="4"><span class="day">الخميس</span><span class="closed-tag">مقفول</span></li><li data-day="5"><span class="day">الجمعة</span><span class="closed-tag">مقفول</span></li></ul>
-            <div class="note">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-              <span>قبل ما تيجي، كلمنا على <a href="tel:+201503080822" dir="ltr" style="color:inherit;font-weight:700">015 03080822</a> ونحددلك معاد.</span>
-            </div>
-          </div>
-        </div>
-        <div id="about"><div class="section-head">
-            <span class="kicker">تقييم المرضى</span>
-            <h2>٤.٩ من ٥ على Google</h2>
-          </div>
-          <div class="card">
-            <div class="rating-big">
-              <span class="num">٤.٩</span>
-              <div>
-                <div class="stars" aria-hidden="true">★★★★★</div>
-                <div class="cap">١١٣ تقييم على Google</div>
-              </div>
-            </div>
-            <p style="margin-top:14px;color:var(--ink-soft);font-size:15px">أكتر الحاجات اللي المرضى بيمدحوها في التقييمات:</p><div class="praise"><span class="chip">التعقيم <i>١٢</i></span><span class="chip">النظافة <i>١٠</i></span><span class="chip">التمريض <i>٩</i></span><span class="chip">الذوق <i>٩</i></span></div>
-            <p style="margin-top:14px"><a class="link-plain" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">اقرأ التقييمات على Google
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></a></p>
-          </div></div>
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head"><span class="kicker">مواعيد العمل</span><h2>بنفتح بالليل، من السبت للأربعاء</h2></div>
+        <div class="card"><ul class="hours-list" id="hl-ar"><li data-day="6"><span class="day">السبت</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="0"><span class="day">الأحد</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="1"><span class="day">الاتنين</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="2"><span class="day">الثلاثاء</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="3"><span class="day">الأربعاء</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li data-day="4" class="off"><span class="day">الخميس</span><span class="closed-tag">مقفول</span></li><li data-day="5" class="off"><span class="day">الجمعة</span><span class="closed-tag">مقفول</span></li></ul></div>
       </div>
-    </div>
-  </section>
-
-  <section id="place">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">المكان</span>
-        <h2>فين تلاقينا</h2>
-        <p>شارع إسكندرية، الهانوفيل، فوق محلات الشناوي للموبايلات، قسم الدخيلة، الإسكندرية</p>
-      </div>
-      <div class="card">
-        <div class="place-grid">
-        <div class="place-row">
-          <span class="place-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
-          <div><b>العنوان</b><span>شارع إسكندرية، الهانوفيل، فوق محلات الشناوي للموبايلات، قسم الدخيلة، الإسكندرية</span></div>
-        </div>
-        <div class="place-row">
-          <span class="place-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg></span>
-          <div><b>التليفون</b><span><a href="tel:+201503080822" dir="ltr" style="color:inherit;text-decoration:none">015 03080822</a></span></div>
-        </div>
-        <div class="place-row">
-          <span class="place-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-          <div><b>المواعيد</b><span>السبت للأربعاء، ٥:٠٠ م – ١١:٠٠ م · الخميس والجمعة مقفول</span></div>
-        </div>
-        <div class="place-row">
-          <span class="place-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></span>
-          <div><b>بلس كود</b><span dir="ltr" style="display:inline-block">4Q2F+8Q قسم الدخيلة</span></div>
-        </div>
-        </div>
-        <div class="place-actions">
-          <a class="btn btn-outline" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l9 18-9-4-9 4 9-18z"/></svg>
-            الاتجاهات على الخريطة
-          </a>
-          <a class="btn btn-call" href="tel:+201503080822">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
-            كلمنا
-          </a>
+      <div>
+        <div class="card about-card">
+          <p class="about-text">وي كير عيادة أسنان بفرعين: فرع الهانوفيل على شارع إسكندرية–مطروح فوق الشناوي للموبايلات، وفرع سيدي بشر أمام محطة الترام في برج القاضي الفاضل. المواعيد المنشورة للفرع الأساسي مسائية: من السبت للأربعاء، من ٥ لـ ١١ بالليل.</p>
+          <p class="note-src">المواعيد من صفحة المكان على Google.</p>
         </div>
       </div>
     </div>
   </section>
-  <section id="contact">
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">تقييمات المرضى</span><h2>الناس بتقول إيه</h2>
+        <div class="rating-big">
+        <span class="num">٤.٩</span>
+        <span><span class="stars" dir="ltr">★★★★★</span><br><span class="cap">١١٣ تقييم على Google</span></span>
+      </div>
+      </div>
+      <div class="praise"><span class="chip">التعقيم <i>١٢</i></span><span class="chip">النظافة <i>١٠</i></span><span class="chip">التمريض <i>٩</i></span><span class="chip">الذوق <i>٩</i></span></div>
+      <div class="rev-grid"><article class="rev">
+        <div class="rev-head"><b>حسين محمود</b><span class="rev-when">قبل شهر</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" >بصراحة من أحسن عيادات الأسنان اللي روحتها في اسكندرية. من أول الاستقبال ذوق جداً والمواعيد مظبوطة، والعيادة نضيفة ومعقمة جداً </p>
+      </article><article class="rev">
+        <div class="rev-head"><b>Roshdy mahsoub</b><span class="rev-when">قبل شهرين</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" >عيادة ممتازة و المواعيد مظبوطة و التيم متعاون جدا ، و دكتور ديفيد شاطر جدا و متعاون و بيوضح الحالة كلها </p>
+      </article><article class="rev">
+        <div class="rev-head"><b>Manal</b><span class="rev-when">قبل شهرين</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" >المكان نضيف جدا كمان كل حاجه بتبقى معقمه والمعامله حلوه جدا والدكتور شاطر جدا واسلوبه ومعاملته كويسين والممرضات بشوشين ومعاملتهم كويسه جدا شكرا ليكم </p>
+      </article><article class="rev">
+        <div class="rev-head"><b>ABOUZEID RIZK ABOUZEID IBRAHIM</b><span class="rev-when">قبل ٥ أشهر</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" >بصراحه المكان ممتاز والتيم تعاملهم حلو جدا
+خصوصا الدكتور تعامله ممتاز جدا وشغله حلو اوى
+في التركيبات او الحشوات وبيشرح ويفهمك الشغل والخطوات بشرح حلو وبسيط
+ارشحه جداا والله </p>
+      </article></div>
+      <p class="note-src">تقييمات حقيقية من صفحة المكان على Google — بالنص واسم صاحب التقييم.</p>
+      <a class="link-plain" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">شوف كل التقييمات على Google</a>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">الخدمات</span><h2>إيه اللي بنعمله</h2></div>
+      <div class="svc-grid"><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>طب أسنان عام</span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>حشوات</span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>تركيبات</span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>جراحة الفم والأسنان</span></div></div>
+    </div>
+  </section>
+  <section id="book">
     <div class="wrap">
       <div class="card book-card">
-        <div class="section-head" style="margin-bottom:0">
-          <span class="kicker" style="color:#7fe3d0">احجز معادك</span>
-          <h2>اختار اليوم اللي يناسبك</h2>
-          <p>هيفتحلك واتساب برسالة جاهزة فيها اليوم اللي اخترته — ابعتلنا وإحنا نأكدلك المعاد.</p>
-        </div>
-        <div class="days" role="group" aria-label="اختيار اليوم"><button class="day-btn" type="button" data-day="السبت" aria-pressed="false">السبت</button><button class="day-btn" type="button" data-day="الأحد" aria-pressed="false">الأحد</button><button class="day-btn" type="button" data-day="الاثنين" aria-pressed="false">الاثنين</button><button class="day-btn" type="button" data-day="الثلاثاء" aria-pressed="false">الثلاثاء</button><button class="day-btn" type="button" data-day="الأربعاء" aria-pressed="false">الأربعاء</button></div>
-        <a class="btn btn-wa" id="bookWa" href="https://wa.me/201503080822?text=السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4zm-3 4.3c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2 0 1.2.9 2.4 1 2.5.1.2 1.6 2.6 4 3.5 2 .8 2.4.6 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.5-.6-.5z"/></svg>
-          احجز على واتساب
-        </a>
-        <p class="book-hint">أو كلمنا مباشرة على <a href="tel:+201503080822" dir="ltr" style="color:#d8f7ee">015 03080822</a></p>
+        <h2>اختار اليوم اللي يناسبك</h2>
+        <p>هيفتحلك واتساب برسالة جاهزة فيها اليوم اللي اخترته — ابعتلنا وإحنا نأكدلك المعاد.</p>
+        <div class="days" role="group"><button class="day-btn" type="button" data-day="السبت" data-wa="201503080822" data-intro="السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" aria-pressed="false">السبت</button><button class="day-btn" type="button" data-day="الأحد" data-wa="201503080822" data-intro="السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" aria-pressed="false">الأحد</button><button class="day-btn" type="button" data-day="الاتنين" data-wa="201503080822" data-intro="السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" aria-pressed="false">الاتنين</button><button class="day-btn" type="button" data-day="الثلاثاء" data-wa="201503080822" data-intro="السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" aria-pressed="false">الثلاثاء</button><button class="day-btn" type="button" data-day="الأربعاء" data-wa="201503080822" data-intro="السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" aria-pressed="false">الأربعاء</button></div>
+        <a class="btn btn-wa" id="wa-ar" href="https://wa.me/201503080822?text=السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4z"/></svg>احجز على واتساب</a>
+        <a class="btn btn-ghost" href="tel:+201503080822"><span dir="ltr">015 03080822</span></a>
       </div>
     </div>
   </section>
   <section id="offer">
     <div class="wrap">
       <div class="card offer-card">
-        <div class="section-head">
-          <span class="kicker">العرض</span>
-          <h2>لو حبيتوا تاخدوه</h2>
-        </div>
-        <ul class="offer-list"><li><b>٥٠٠٠ جنيه</b><span>الموقع لوحده، على لينك من عندنا، من غير دومين.</span></li><li><b>٨٥٠٠ جنيه</b><span>الموقع على دومين باسمكم، الدومين علينا (حوالي ١٢ دولار في السنة)، ومعاه تعديلات سنة كاملة.</span></li><li><b>الدفع</b><span>قبل التسليم، كاش أو فودافون كاش. بتشوفوا الموقع جاهز، وبعدها تدفعوا، وبعدها نسجل الدومين باسمكم ونسلمكم الملفات.</span></li><li><b>الملكية</b><span>ملككم: الدومين باسمكم والملفات بتتسلم لكم، مش مربوطة بينا.</span></li><li><b>بعد السنة الأولى</b><span>تجديد الدومين بس (حوالي ١٢ دولار) وأي تعديلات نتفق عليها وقتها.</span></li></ul>
-        <p class="offer-foot">لو مش عاجبكم، مفيش أي التزام عليكم ومش هنرجع نكلمكم تاني.</p>
+        <span class="kicker">لو عايز الموقع ده</span>
+        <ul class="offer-list"><li><b>٥٬٠٠٠ جنيه</b><span>الموقع لوحده، على لينك من عندنا.</span></li><li><b>٨٬٥٠٠ جنيه</b><span>الموقع على دومين باسم المكان، ومعاه سنة كاملة تعديلات.</span></li></ul>
+        <p class="offer-foot">الدفع قبل التسليم، كاش أو فودافون كاش. الدومين بيتسجل باسمك، والموقع ملكك مش مربوط بينا. بعد السنة الأولى، تجديد الدومين بس (حوالي ١٢ دولار في السنة)، وأي تعديلات بنتفق عليها وقتها.</p>
       </div>
     </div>
   </section>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-grid">
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
       <div>
-        <div class="foot-brand">
-          <span class="brand-mark" aria-hidden="true" style="width:38px;height:38px;flex:0 0 38px;border-radius:11px">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          </span>
-          <b>عيادات وي كير لطب الأسنان</b>
-        </div>
-        <div class="foot-lines" style="margin-top:12px">
-          <span>شارع إسكندرية، الهانوفيل، فوق محلات الشناوي للموبايلات، قسم الدخيلة، الإسكندرية</span>
-          <span dir="ltr" style="text-align:right">015 03080822</span>
-          <span>السبت للأربعاء، ٥:٠٠ م – ١١:٠٠ م · الخميس والجمعة مقفول</span>
+        <div class="foot-brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><b>عيادات وي كير لطب الأسنان</b></div>
+        <div class="foot-lines"><span>فرع الهانوفيل (العجمي) — شارع إسكندرية مطروح الرئيسي، فوق الشناوي للموبايلات، الهانوفيل، العجمي، الإسكندرية</span><span>فرع سيدي بشر (الفسحة) — أمام محطة الترام، برج القاضي الفاضل، سيدي بشر، الإسكندرية ٢١٩٢٨</span>
+          <a href="tel:+201503080822" dir="ltr">015 03080822</a>
+          <a href="https://wa.me/201503080822?text=السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" target="_blank" rel="noopener">واتساب</a>
         </div>
       </div>
-      <div>
-        <div class="foot-lines foot-links">
-          <a href="tel:+201503080822">اتصل بينا</a>
-          <a href="https://wa.me/201503080822" target="_blank" rel="noopener">واتساب</a>
-          <a href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">الاتجاهات</a>
-        </div>
-        <p class="foot-src">بيانات العيادة ومواعيد العمل والتقييمات من صفحة العيادة على Google. المواعيد محدثة في ديسمبر ٢٠٢٦.</p>
-      </div>
+      <div><p class="foot-src">الأسماء والعناوين والمواعيد والتقييمات من صفحة العيادة على Google وصفحتها على فيسبوك. آخر مراجعة: ديسمبر ٢٠٢٦.</p></div>
+    </div>
+  </footer>
+  <div class="mobile-bar">
+    <a class="btn btn-call" href="tel:+201503080822">اتصل</a>
+    <a class="btn btn-wa" href="https://wa.me/201503080822?text=السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" target="_blank" rel="noopener">واتساب</a>
+  </div>
+</div><div class="page" data-page="en" lang="en" dir="ltr">
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="WeCare Dental Clinics">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      <span class="brand-name"><b>WeCare</b><span>Hanoville · Fesha</span></span>
+    </a>
+    <div class="head-right">
+      <button class="lang-btn" type="button" data-setlang="ar" aria-label="العربية">العربية</button>
+      <a class="call-btn" href="tel:+201503080822"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg><span dir="ltr">015 03080822</span></a>
     </div>
   </div>
-</footer>
-<div class="mobile-bar">
-  <a class="btn btn-call" href="tel:+201503080822">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
-    اتصل
-  </a>
-  <a class="btn btn-wa" href="https://wa.me/201503080822?text=السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4zm-3 4.3c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2 0 1.2.9 2.4 1 2.5.1.2 1.6 2.6 4 3.5 2 .8 2.4.6 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.5-.6-.5z"/></svg>
-    واتساب
-  </a>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <div class="hero-inner">
+          <span class="eyebrow">Hanoville &amp; Fesha, Alexandria</span>
+          <h1>WeCare Dental Clinics<span>عيادات وي كير لطب الأسنان</span></h1>
+          <a class="proof-pill" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">
+        <span class="proof-num">4.9</span>
+        <span class="proof-meta"><span class="proof-stars" dir="ltr">★★★★★</span>
+        <span class="proof-cap">113 reviews on Google</span></span>
+      </a>
+          <figure class="hero-quote">
+        <blockquote>Honestly one of the best dental clinics I have been to in Alexandria. From reception onwards everyone was very kind, appointments run on time, and the clinic is clean and very well sterilised.</blockquote>
+        <figcaption><b>حسين محمود</b><span>a month ago · <span class="q-stars" dir="ltr">★★★★★</span></span></figcaption>
+      </figure>
+          <p class="lead">A dental clinic with two branches in Alexandria — 4.9 out of 5 from 113 Google reviews.</p>
+          <ul class="hero-branches"><li><b>Hanoville branch (Agami)</b><span>Alexandria–Matrouh Rd, above El Shennawy Mobiles</span></li><li><b>Sidi Bishr branch (Fesha)</b><span>Opposite the tram station, El Kady El Fadel tower</span></li></ul>
+          <div class="hero-cta">
+            <a class="btn btn-call" href="tel:+201503080822"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>Call us · <span dir="ltr">015 03080822</span></a>
+            <a class="btn btn-wa" href="https://wa.me/201503080822?text=Hello, I would like to book an appointment at WeCare Dental Clinics" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4zm-3 4.3c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2 0 1.2.9 2.4 1 2.5.1.2 1.6 2.6 4 3.5 2 .8 2.4.6 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.5-.6-.5z"/></svg>Book on WhatsApp</a>
+          </div>
+          <div class="status"><span class="dot" id="dot-en"></span><span id="st-en">…</span><span class="status-hours">Sat–Wed, 5pm–11pm</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="branches">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Branches</span><h2>Where to find us</h2></div>
+      <div class="branch-grid"><article class="branch">
+        <h3>Hanoville branch (Agami)</h3>
+        <p class="branch-addr">Alexandria–Marsa Matrouh main road, above El Shennawy Mobiles, Hanoville, Agami, Alexandria</p>
+        
+        <p class="branch-hrs">Saturday to Wednesday, 5pm – 11pm</p>
+        <div class="branch-actions">
+          <a class="btn btn-sm btn-outline" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">Directions</a>
+          <a class="btn btn-sm btn-ghost-dark" href="tel:+201503080822"><span dir="ltr">015 03080822</span></a>
+        </div>
+      </article><article class="branch">
+        <h3>Sidi Bishr branch (Fesha)</h3>
+        <p class="branch-addr">Opposite the tram station, El Kady El Fadel tower, Sidi Bishr, Alexandria 21928</p>
+        <p class="branch-note">Call for this branch&#x27;s hours</p>
+        
+        <div class="branch-actions">
+          <a class="btn btn-sm btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A%20%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%84%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%B4%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener">Directions</a>
+          <a class="btn btn-sm btn-ghost-dark" href="tel:+201503080822"><span dir="ltr">015 03080822</span></a>
+        </div>
+      </article></div>
+    </div>
+  </section>
+  <section id="hours">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head"><span class="kicker">Opening hours</span><h2>Evenings, Saturday to Wednesday</h2></div>
+        <div class="card"><ul class="hours-list" id="hl-en"><li data-day="6"><span class="day">Saturday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li data-day="0"><span class="day">Sunday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li data-day="1"><span class="day">Monday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li data-day="2"><span class="day">Tuesday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li data-day="3"><span class="day">Wednesday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li data-day="4" class="off"><span class="day">Thursday</span><span class="closed-tag">Closed</span></li><li data-day="5" class="off"><span class="day">Friday</span><span class="closed-tag">Closed</span></li></ul></div>
+      </div>
+      <div>
+        <div class="card about-card">
+          <p class="about-text">WeCare is a dental clinic with two branches: Hanoville, on the Alexandria–Marsa Matrouh road above El Shennawy Mobiles, and Sidi Bishr, opposite the tram station in El Kady El Fadel tower. The hours published for the main branch are evening hours: Saturday to Wednesday, 5pm to 11pm.</p>
+          <p class="note-src">Hours as published on the Google listing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Patient reviews</span><h2>What patients say</h2>
+        <div class="rating-big">
+        <span class="num">4.9</span>
+        <span><span class="stars" dir="ltr">★★★★★</span><br><span class="cap">113 reviews on Google</span></span>
+      </div>
+      </div>
+      <div class="praise"><span class="chip">Sterilisation <i>12</i></span><span class="chip">Cleanliness <i>10</i></span><span class="chip">Nursing <i>9</i></span><span class="chip">Manners <i>9</i></span></div>
+      <div class="rev-grid"><article class="rev">
+        <div class="rev-head"><b>حسين محمود</b><span class="rev-when">a month ago</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" dir="rtl" lang="ar">Honestly one of the best dental clinics I have been to in Alexandria. From reception onwards everyone was very kind, appointments run on time, and the clinic is clean and very well sterilised. <span class="tr-tag">translated from Arabic</span></p>
+      </article><article class="rev">
+        <div class="rev-head"><b>Roshdy mahsoub</b><span class="rev-when">2 months ago</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" dir="rtl" lang="ar">An excellent clinic. Appointments run on time and the team is very helpful. Dr David is very skilled and cooperative and explains the whole case. <span class="tr-tag">translated from Arabic</span></p>
+      </article><article class="rev">
+        <div class="rev-head"><b>Manal</b><span class="rev-when">2 months ago</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" dir="rtl" lang="ar">The place is very clean and everything is sterilised. The way they treat you is very nice, the doctor is very skilled and good with people, and the nurses are cheerful and very kind. Thank you. <span class="tr-tag">translated from Arabic</span></p>
+      </article><article class="rev">
+        <div class="rev-head"><b>ABOUZEID RIZK ABOUZEID IBRAHIM</b><span class="rev-when">5 months ago</span></div>
+        <span class="rev-stars" dir="ltr">★★★★★</span>
+        <p class="rev-text" dir="rtl" lang="ar">Honestly the place is excellent and the team treats you very well. The doctor especially is excellent with people and his work is very good, in crowns and fillings, and he explains the work and the steps simply and clearly. I really recommend him. <span class="tr-tag">translated from Arabic</span></p>
+      </article></div>
+      <p class="note-src">Real reviews from the Google listing, quoted as written, with the reviewer&#x27;s name.</p>
+      <a class="link-plain" href="https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar" target="_blank" rel="noopener">Read every review on Google</a>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Services</span><h2>What we do</h2></div>
+      <div class="svc-grid"><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>General dentistry</span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Fillings</span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Crowns and prosthetics</span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Oral surgery</span></div></div>
+    </div>
+  </section>
+  <section id="book">
+    <div class="wrap">
+      <div class="card book-card">
+        <h2>Pick a day that suits you</h2>
+        <p>WhatsApp opens with the day you picked already written. Send it and we will confirm your slot.</p>
+        <div class="days" role="group"><button class="day-btn" type="button" data-day="Saturday" data-wa="201503080822" data-intro="Hello, I would like to book an appointment at WeCare Dental Clinics" aria-pressed="false">Saturday</button><button class="day-btn" type="button" data-day="Sunday" data-wa="201503080822" data-intro="Hello, I would like to book an appointment at WeCare Dental Clinics" aria-pressed="false">Sunday</button><button class="day-btn" type="button" data-day="Monday" data-wa="201503080822" data-intro="Hello, I would like to book an appointment at WeCare Dental Clinics" aria-pressed="false">Monday</button><button class="day-btn" type="button" data-day="Tuesday" data-wa="201503080822" data-intro="Hello, I would like to book an appointment at WeCare Dental Clinics" aria-pressed="false">Tuesday</button><button class="day-btn" type="button" data-day="Wednesday" data-wa="201503080822" data-intro="Hello, I would like to book an appointment at WeCare Dental Clinics" aria-pressed="false">Wednesday</button></div>
+        <a class="btn btn-wa" id="wa-en" href="https://wa.me/201503080822?text=Hello, I would like to book an appointment at WeCare Dental Clinics" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4z"/></svg>Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+201503080822"><span dir="ltr">015 03080822</span></a>
+      </div>
+    </div>
+  </section>
+  <section id="offer">
+    <div class="wrap">
+      <div class="card offer-card">
+        <span class="kicker">If you want this site</span>
+        <ul class="offer-list"><li><b>EGP 5,000</b><span>The site on its own, on a link of ours.</span></li><li><b>EGP 8,500</b><span>The site on a domain in your own name, with a full year of edits.</span></li></ul>
+        <p class="offer-foot">Payment before handover, cash or Vodafone Cash. The domain is registered in your name, and the site is yours, not tied to us. After the first year, only the domain renewal (about $12 a year), and any further edits we agree on then.</p>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div>
+        <div class="foot-brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c-1.9 0-2.6-.9-4.3-.9C5.3 3.3 3.8 5.3 3.8 8c0 2.6.8 4 1.3 6 .4 1.7.5 4 1.6 4 1.2 0 1.1-2.2 1.5-4 .3-1.4.8-2.2 2-2.2s1.8.8 2 2.2c.4 1.8.3 4 1.5 4 1.1 0 1.2-2.3 1.6-4 .5-2 1.3-3.4 1.3-6 0-2.7-1.5-4.7-3.9-4.7-1.7 0-2.4.9-4.3.9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><b>WeCare Dental Clinics</b></div>
+        <div class="foot-lines"><span>Hanoville branch (Agami) — Alexandria–Marsa Matrouh main road, above El Shennawy Mobiles, Hanoville, Agami, Alexandria</span><span>Sidi Bishr branch (Fesha) — Opposite the tram station, El Kady El Fadel tower, Sidi Bishr, Alexandria 21928</span>
+          <a href="tel:+201503080822" dir="ltr">015 03080822</a>
+          <a href="https://wa.me/201503080822?text=Hello, I would like to book an appointment at WeCare Dental Clinics" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div><p class="foot-src">Names, addresses, hours and reviews come from the clinic&#x27;s Google listing and its Facebook page. Last checked: December 2026.</p></div>
+    </div>
+  </footer>
+  <div class="mobile-bar">
+    <a class="btn btn-call" href="tel:+201503080822">Call</a>
+    <a class="btn btn-wa" href="https://wa.me/201503080822?text=Hello, I would like to book an appointment at WeCare Dental Clinics" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
 </div>
 <script>
 (function(){
-  var HOURS = {"6": [1020, 1380], "0": [1020, 1380], "1": [1020, 1380], "2": [1020, 1380], "3": [1020, 1380]};
-  var DAYS = {"0": "الأحد", "1": "الاثنين", "2": "الثلاثاء", "3": "الأربعاء", "4": "الخميس", "5": "الجمعة", "6": "السبت"};
-
-  var now = new Date();
-  var day = now.getDay();
-  var mins = now.getHours()*60 + now.getMinutes();
-  var rows = document.querySelectorAll('#hoursList li');
-  rows.forEach(function(li){
-    if (parseInt(li.dataset.day,10) === day) {
-      li.classList.add('today');
-      var tag = document.createElement('span');
-      tag.className = 'badge-now';
-      tag.textContent = 'النهاردة';
-      li.querySelector('.day').appendChild(tag);
-    }
-  });
-  function isOpen(d,m){ return !!HOURS[d] && m >= HOURS[d][0] && m < HOURS[d][1]; }
-  function nextOpen(from){ for (var i=1;i<=7;i++){ var d=(from+i)%7; if (HOURS[d]) return {d:d,i:i}; } }
-  var dot = document.getElementById('statusDot');
-  var txt = document.getElementById('statusText');
-  if (isOpen(day,mins)) { txt.textContent = 'العيادة مفتوحة دلوقتي — بنقفل ١١ مساءً'; }
-  else {
-    dot.classList.add('closed');
-    if (!HOURS[day]) { txt.textContent = 'النهاردة أجازة — بنفتح السبت ٥ مساءً'; }
-    else if (mins < HOURS[day][0]) { dot.classList.remove('closed'); txt.textContent = 'بنفتح النهاردة ٥ مساءً'; }
-    else { var n = nextOpen(day); txt.textContent = (n.i === 1 ? 'قفلنا النهاردة — بنفتح بكرة ٥ مساءً' : 'قفلنا النهاردة — بنفتح {day} ٥ مساءً') .replace('{day}', DAYS[n.d]); }
+  var D = {"ar": {"hours": {"6": [1020, 1380], "0": [1020, 1380], "1": [1020, 1380], "2": [1020, 1380], "3": [1020, 1380]}, "days": {"0": "الأحد", "1": "الاتنين", "2": "الثلاثاء", "3": "الأربعاء", "4": "الخميس", "5": "الجمعة", "6": "السبت"}, "t": {"open_now": "مفتوح دلوقتي", "closed_today": "النهاردة أجازة", "opens_today": "بنفتح النهاردة {t}", "opens_tomorrow": "قفلنا النهاردة — بنفتح بكرة {t}", "opens_day": "قفلنا النهاردة — بنفتح {d} {t}", "today": "النهاردة"}}, "en": {"hours": {"6": [1020, 1380], "0": [1020, 1380], "1": [1020, 1380], "2": [1020, 1380], "3": [1020, 1380]}, "days": {"0": "Sunday", "1": "Monday", "2": "Tuesday", "3": "Wednesday", "4": "Thursday", "5": "Friday", "6": "Saturday"}, "t": {"open_now": "Open now", "closed_today": "Closed today", "opens_today": "Opens today at {t}", "opens_tomorrow": "Closed now, opens tomorrow at {t}", "opens_day": "Closed now, opens {d} at {t}", "today": "Today"}}};
+  var doc = document.documentElement;
+  function setLang(l){
+    doc.setAttribute('data-lang', l); doc.setAttribute('lang', l);
+    doc.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+    try { localStorage.setItem('demo-lang', l); } catch(e){}
   }
-  var base = 'https://wa.me/201503080822?text=';
-  var intro = 'السلام عليكم، عايز أحجز معاد في عيادات وي كير لطب الأسنان';
-  var wa = document.getElementById('bookWa');
-  var picked = null;
-  document.querySelectorAll('.day-btn').forEach(function(b){
-    b.addEventListener('click', function(){
-      picked = (picked === b.dataset.day) ? null : b.dataset.day;
-      document.querySelectorAll('.day-btn').forEach(function(x){
-        x.setAttribute('aria-pressed', x.dataset.day === picked ? 'true' : 'false');
+  document.querySelectorAll('[data-setlang]').forEach(function(btn){
+    btn.addEventListener('click', function(){ setLang(btn.getAttribute('data-setlang')); });
+  });
+  var q = (location.search.match(/[?&]lang=(ar|en)/) || [])[1];
+  if (q) setLang(q);
+  else { try { var saved = localStorage.getItem('demo-lang'); if (saved) setLang(saved); } catch(e){} }
+
+  ['ar','en'].forEach(function(lang){
+    var L = D[lang], t = L.t;
+    var now = new Date(), day = now.getDay(), mins = now.getHours()*60 + now.getMinutes();
+    var rows = document.querySelectorAll('#hl-' + lang + ' li');
+    rows.forEach(function(li){
+      if (parseInt(li.dataset.day, 10) === day) {
+        li.classList.add('today');
+        var tag = document.createElement('span');
+        tag.className = 'badge-now'; tag.textContent = t.today;
+        li.querySelector('.day').appendChild(tag);
+      }
+    });
+    function isOpen(d,m){ return !!L.hours[d] && m >= L.hours[d][0] && m < L.hours[d][1]; }
+    function nextOpen(from){ for (var i=1;i<=7;i++){ var d=(from+i)%7; if (L.hours[d]) return {d:d,i:i}; } }
+    var dot = document.getElementById('dot-' + lang), st = document.getElementById('st-' + lang);
+    function fmt(m){ var h = Math.floor(m/60), mm = m%60, h12 = h%12 || 12,
+      ap = h < 12 ? (lang==='ar'?'ص':'am') : (lang==='ar'?'م':'pm'),
+      out = h12 + ':' + (mm<10?'0':'') + mm + ' ' + ap;
+      if (lang==='ar') out = out.replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+      return out; }
+    if (!dot || !st) return;
+    if (isOpen(day, mins)) { st.textContent = t.open_now; }
+    else {
+      dot.classList.add('closed');
+      if (!L.hours[day]) { st.textContent = t.closed_today; }
+      else if (mins < L.hours[day][0]) { dot.classList.remove('closed'); st.textContent = t.opens_today.replace('{t}', fmt(L.hours[day][0])); }
+      else { var n = nextOpen(day);
+        st.textContent = (n.i === 1 ? t.opens_tomorrow : t.opens_day.replace('{d}', L.days[n.d])).replace('{t}', fmt(L.hours[n.d][0])); }
+    }
+    var waLink = document.getElementById('wa-' + lang);
+    var picked = null;
+    document.querySelectorAll('[data-page="' + lang + '"] .day-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        picked = (picked === btn.dataset.day) ? null : btn.dataset.day;
+        document.querySelectorAll('[data-page="' + lang + '"] .day-btn').forEach(function(x){
+          x.setAttribute('aria-pressed', x.dataset.day === picked ? 'true' : 'false');
+        });
+        var txt = btn.dataset.intro + (picked ? ' — ' + picked : '');
+        waLink.href = 'https://wa.me/' + btn.dataset.wa + '?text=' + encodeURIComponent(txt);
       });
-      wa.href = base + encodeURIComponent(intro + (picked ? ' يوم' + picked : ''));
     });
   });
 })();
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "عيادات وي كير لطب الأسنان", "address": "شارع إسكندرية، الهانوفيل، فوق محلات الشناوي للموبايلات، قسم الدخيلة، الإسكندرية", "telephone": "+201503080822", "alternateName": "WeCare Dental Clinics", "url": "https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Saturday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Sunday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Monday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Tuesday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Wednesday", "opens": "17:00", "closes": "23:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": 4.9, "reviewCount": 113}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "عيادات وي كير لطب الأسنان", "alternateName": "WeCare Dental Clinics", "telephone": "+201503080822", "address": "شارع إسكندرية مطروح الرئيسي، فوق الشناوي للموبايلات، الهانوفيل، العجمي، الإسكندرية", "inLanguage": ["ar", "en"], "url": "https://www.google.com/maps/place/WeCare+Dental+Clinics+-+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA+%D9%88%D9%8A+%D9%83%D9%8A%D8%B1+%D9%84%D8%B7%D8%A8+%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86+%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%E2%80%AD/@31.1008125,29.7744375,17z/data=!3m1!4b1!4m6!3m5!1s0x14f595334ea01dcf:0xfc01ce0d7744dd69!8m2!3d31.1008125!4d29.7744375!16s%2Fg%2F11tfyxkkk6?hl=ar", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Saturday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Sunday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Monday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Tuesday", "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Wednesday", "opens": "17:00", "closes": "23:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": 4.9, "reviewCount": 113}, "review": [{"@type": "Review", "author": {"@type": "Person", "name": "حسين محمود"}, "reviewRating": {"@type": "Rating", "ratingValue": 5}, "reviewBody": "بصراحة من أحسن عيادات الأسنان اللي روحتها في اسكندرية. من أول الاستقبال ذوق جداً والمواعيد مظبوطة، والعيادة نضيفة ومعقمة جداً"}, {"@type": "Review", "author": {"@type": "Person", "name": "Roshdy mahsoub"}, "reviewRating": {"@type": "Rating", "ratingValue": 5}, "reviewBody": "عيادة ممتازة و المواعيد مظبوطة و التيم متعاون جدا ، و دكتور ديفيد شاطر جدا و متعاون و بيوضح الحالة كلها"}, {"@type": "Review", "author": {"@type": "Person", "name": "Manal"}, "reviewRating": {"@type": "Rating", "ratingValue": 5}, "reviewBody": "المكان نضيف جدا كمان كل حاجه بتبقى معقمه والمعامله حلوه جدا والدكتور شاطر جدا واسلوبه ومعاملته كويسين والممرضات بشوشين ومعاملتهم كويسه جدا شكرا ليكم"}, {"@type": "Review", "author": {"@type": "Person", "name": "ABOUZEID RIZK ABOUZEID IBRAHIM"}, "reviewRating": {"@type": "Rating", "ratingValue": 5}, "reviewBody": "بصراحه المكان ممتاز والتيم تعاملهم حلو جدا\nخصوصا الدكتور تعامله ممتاز جدا وشغله حلو اوى\nفي التركيبات او الحشوات وبيشرح ويفهمك الشغل والخطوات بشرح حلو وبسيط\nارشحه جداا والله"}]}</script>
 </body>
 </html>
