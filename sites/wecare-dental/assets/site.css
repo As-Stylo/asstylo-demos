@@ -271,7 +271,6 @@ section{padding:34px 0}
 .shot{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .shot img{display:block;width:100%;height:230px;object-fit:cover}
 .shot figcaption{padding:10px 14px;font-size:14px;color:var(--ink-soft);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.ph-tag{font-size:11.5px;background:var(--mint);color:var(--teal-deep);border-radius:999px;padding:2px 9px;font-weight:700}
 .team-grid{display:grid;gap:12px}
 @media(min-width:640px){.team-grid{grid-template-columns:1fr 1fr}}
 .member{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff}
@@ -315,3 +314,6 @@ section{padding:34px 0}
 .qa{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:#fff}
 .qa summary{font-weight:700;font-size:15.5px;cursor:pointer;color:var(--ink)}
 .qa p{margin-top:8px;font-size:15px;line-height:1.8;color:var(--ink-soft)}
+.svc-card em{display:block;font-style:normal;font-size:13.5px;color:var(--ink-soft);margin-top:4px;line-height:1.6}
+.svc-card{align-items:center}
+.svc-card em{margin-inline-end:26px}
