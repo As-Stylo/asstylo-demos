@@ -324,6 +324,26 @@ section{padding:34px 0}
 .stat b{display:block;font-size:24px;color:var(--teal-deep);line-height:1.2}
 .stat span{font-size:12.5px;color:var(--ink-soft)}
 
+/* photography */
+.hero-media img{width:100%;height:250px;object-fit:cover;border-radius:16px;margin-top:18px;display:block}
+@media(min-width:900px){
+  .hero-card{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+  .hero-media img{margin-top:0;height:440px;border-radius:18px}
+  .hero-card .hero-inner{max-width:none}
+}
+.wide-shot{display:block;width:100%;height:260px;object-fit:cover;border-radius:16px;margin-top:18px;border:1px solid var(--line)}
+.shot img{height:250px}
+
+/* service substance */
+.svc-sec{margin-top:22px}
+.svc-sec h3{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:6px}
+.svc-sec p{font-size:16px;line-height:1.85;color:var(--ink)}
+.faq{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.faq-h{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:10px}
+.qa{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:#fff}
+.qa summary{font-weight:700;font-size:15.5px;cursor:pointer;color:var(--ink)}
+.qa p{margin-top:8px;font-size:15px;line-height:1.8;color:var(--ink-soft)}
+
 html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>
 </head>
@@ -343,6 +363,7 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
   <div class="mnav"><div class="wrap mnav-in"><a href="index.html">الرئيسية</a><a href="about.html" class="active">عن العيادة</a><a href="services.html">الخدمات</a><a href="gallery.html">صور العيادة</a><a href="reviews.html">آراء المرضى</a><a href="book.html">احجز</a><a href="contact.html">اتصل بنا</a></div></div>
 </header><main class="page-main"><section class="sec"><div class="wrap"><div class="section-head"><span class="kicker">العيادات</span><h2>فين تلاقينا</h2></div>
       <div class="card about-card"><p class="about-text">وي كير عيادة أسنان بفرعين: فرع الهانوفيل على شارع إسكندرية–مطروح فوق الشناوي للموبايلات، وفرع سيدي بشر أمام محطة الترام في برج القاضي الفاضل. المواعيد المنشورة للفرع الأساسي مسائية: من السبت للأربعاء، من ٥ لـ ١١ بالليل.</p></div>
+      <img class="wide-shot" src="assets/img/wecare-1.jpg" alt="">
       <div class="two-col" style="margin-top:18px"><div><div class="card"><h3>بنفتح بالليل، من السبت للأربعاء</h3><ul class="hours-list"><li><span class="day">السبت</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li><span class="day">الأحد</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li><span class="day">الاتنين</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li><span class="day">الثلاثاء</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li><span class="day">الأربعاء</span><span class="time" dir="ltr">٥:٠٠ م – ١١:٠٠ م</span></li><li><span class="day">الخميس</span><span class="closed-tag">مقفول</span></li><li><span class="day">الجمعة</span><span class="closed-tag">مقفول</span></li></ul>
     <p class="note-src">المواعيد من صفحة المكان على Google.</p></div></div><div><div class="branch-grid"><article class="branch">
         <h3>فرع الهانوفيل (العجمي)</h3>
@@ -387,6 +408,7 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
   <div class="mnav"><div class="wrap mnav-in"><a href="index.html?lang=en">Home</a><a href="about.html?lang=en" class="active">About</a><a href="services.html?lang=en">Services</a><a href="gallery.html?lang=en">Gallery</a><a href="reviews.html?lang=en">Reviews</a><a href="book.html?lang=en">Book</a><a href="contact.html?lang=en">Contact</a></div></div>
 </header><main class="page-main"><section class="sec"><div class="wrap"><div class="section-head"><span class="kicker">Branches</span><h2>Where to find us</h2></div>
       <div class="card about-card"><p class="about-text">WeCare is a dental clinic with two branches: Hanoville, on the Alexandria–Marsa Matrouh road above El Shennawy Mobiles, and Sidi Bishr, opposite the tram station in El Kady El Fadel tower. The hours published for the main branch are evening hours: Saturday to Wednesday, 5pm to 11pm.</p></div>
+      <img class="wide-shot" src="assets/img/wecare-1.jpg" alt="">
       <div class="two-col" style="margin-top:18px"><div><div class="card"><h3>Evenings, Saturday to Wednesday</h3><ul class="hours-list"><li><span class="day">Saturday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li><span class="day">Sunday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li><span class="day">Monday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li><span class="day">Tuesday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li><span class="day">Wednesday</span><span class="time" dir="ltr">5:00 pm – 11:00 pm</span></li><li><span class="day">Thursday</span><span class="closed-tag">Closed</span></li><li><span class="day">Friday</span><span class="closed-tag">Closed</span></li></ul>
     <p class="note-src">Hours as published on the Google listing.</p></div></div><div><div class="branch-grid"><article class="branch">
         <h3>Hanoville branch (Agami)</h3>

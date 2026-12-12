@@ -324,6 +324,26 @@ section{padding:34px 0}
 .stat b{display:block;font-size:24px;color:var(--teal-deep);line-height:1.2}
 .stat span{font-size:12.5px;color:var(--ink-soft)}
 
+/* photography */
+.hero-media img{width:100%;height:250px;object-fit:cover;border-radius:16px;margin-top:18px;display:block}
+@media(min-width:900px){
+  .hero-card{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+  .hero-media img{margin-top:0;height:440px;border-radius:18px}
+  .hero-card .hero-inner{max-width:none}
+}
+.wide-shot{display:block;width:100%;height:260px;object-fit:cover;border-radius:16px;margin-top:18px;border:1px solid var(--line)}
+.shot img{height:250px}
+
+/* service substance */
+.svc-sec{margin-top:22px}
+.svc-sec h3{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:6px}
+.svc-sec p{font-size:16px;line-height:1.85;color:var(--ink)}
+.faq{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.faq-h{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:10px}
+.qa{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:#fff}
+.qa summary{font-weight:700;font-size:15.5px;cursor:pointer;color:var(--ink)}
+.qa p{margin-top:8px;font-size:15px;line-height:1.8;color:var(--ink-soft)}
+
 html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>
 </head>
@@ -344,7 +364,10 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
 </header><main class="page-main"><section class="sec"><div class="wrap narrow">
       <p class="crumb"><a href="../services.html">الخدمات</a></p>
       <h1 class="page-title">جراحة الفم والأسنان</h1>
-      <p class="lead dark">خلع ضرس أو جراحة بسيطة في الفم بتحتاج تقييم أول: صورة أشعة، وشرح لطريقة الخلع والعناية بعده. مريضة كتبت في تقييمها إن الدكتور شاطر في الجراحة تحديدًا وإن المواعيد منتظمة، وده اللي بيخلي المتابعة بعد الجراحة أسهل.</p>
+      <img class="wide-shot" src="../assets/img/wecare-4.jpg" alt="">
+      <p class="lead dark">خلع و جراحة الفم والضروس بتتعمل بعد كشف وأشعة، وبتخضع لنفس معايير التعقيم في العيادة.</p>
+      <section class="svc-sec"><h3>إمتى الخلع هو الحل</h3><p>لما الضرس يكون مكسور لتحت خط اللثة، أو التسوس وصله لدرجة مش ممكن ترميمها، أو ضرس عقل بيضغط على اللي جنبه، أو في التهاب متكرر حواليه. لو الضرس ممكن يتعالج، الخلع مش أول خيار.</p></section><section class="svc-sec"><h3>الجلسة خطوة بخطوة</h3><p>كشف وأشعة عشان نشوف جذور الضرس والأعصاب حواليه، تخدير موضعي، خلع، وبعدها تنظيف المكان ووضع قطنة أو غرزة لو الحالة محتاجة. بتقعد في العيادة لحد ما مفعول التخدير يبدأ يخف.</p></section><section class="svc-sec"><h3>بعد الخلع</h3><p>العضة على القطنة أول ساعة، ممنوع الشرب بالشاليمو والتدخين والبصق ٢٤ ساعة، وكمادات باردة من بره في أول يوم. الأكل بيبقى طري وبارد شوية، والأدوية بتتوصف لو الحالة محتاجة. الوجع بيخف عادة في ٢ لـ ٣ أيام.</p></section>
+      <div class="faq"><h3 class="faq-h">أسئلة بتتكرر</h3><details class="qa"><summary>الخلع بيوجع بعد ما مفعول البنج يروح؟</summary><p>في وجع بسيط لـ متوسط أول يومين، وبيتحكم فيه بالمسكن اللي الدكتور بيوصفه. لو الوجع زاد بعد اليوم التالت، اتصل بالعيادة.</p></details><details class="qa"><summary>محتاج حد يجي معايا؟</summary><p>لو الخلع جراحي أو هتاخد مهدئ، الأفضل تيجي مع حد يسوق بدالك.</p></details><details class="qa"><summary>الفراغ بيقفل امتى؟</summary><p>اللثة بتلتئم في أسبوع لـ ١٠ أيام، والعضم تحت بيبني نفسه في شهور. لو محتاج تعويض للضرس، بنتكلم في التوقيت المناسب بعد الالتئام.</p></details></div>
       <div class="card book-card" style="margin-top:20px"><h2>اختار اليوم اللي يناسبك</h2><p>هيفتحلك واتساب برسالة جاهزة فيها اليوم اللي اخترته — ابعتلنا وإحنا نأكدلك المعاد.</p><div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">اتصل · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">واتساب</a></div></div>
       <div class="praise" style="margin-top:22px"><a class="chip-link" href="general.html">طب أسنان عام</a><a class="chip-link" href="fillings.html">حشوات</a><a class="chip-link" href="crowns.html">تركيبات</a><a class="chip-link" href="sterilisation.html">التعقيم والنظافة</a></div>
       </div></section></main><footer class="site-footer">
@@ -376,7 +399,10 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
 </header><main class="page-main"><section class="sec"><div class="wrap narrow">
       <p class="crumb"><a href="../services.html?lang=en">Services</a></p>
       <h1 class="page-title">Oral surgery</h1>
-      <p class="lead dark">A tooth extraction or a minor procedure in the mouth starts with an assessment: an X-ray, and an explanation of the extraction and the aftercare. One patient wrote in her review that the dentist is particularly good at surgery and that appointments run on time, which makes follow-up after surgery easier.</p>
+      <img class="wide-shot" src="../assets/img/wecare-4.jpg" alt="">
+      <p class="lead dark">Extractions and oral surgery are done after an examination and X-ray, under the same sterilisation standards as the rest of the clinic.</p>
+      <section class="svc-sec"><h3>When removal is the answer</h3><p>When a tooth is broken below the gum line, when decay has gone too far to restore, when a wisdom tooth presses on the one beside it, or when there is repeated infection around it. If a tooth can be treated, removal is not the first option.</p></section><section class="svc-sec"><h3>The visit, step by step</h3><p>An examination and X-ray to see the roots and the nerves around them, local anaesthetic, the extraction, then the site is cleaned and a gauze pack or a stitch is placed if the case needs one. You stay at the clinic until the anaesthetic starts to wear off.</p></section><section class="svc-sec"><h3>Afterwards</h3><p>Bite on the gauze for the first hour, no straws, smoking or spitting for 24 hours, and cold compresses on the outside for the first day. Food is soft and cool for a while, and medication is prescribed if the case needs it. Pain usually settles in 2 to 3 days.</p></section>
+      <div class="faq"><h3 class="faq-h">Questions patients ask</h3><details class="qa"><summary>Does it hurt after the anaesthetic wears off?</summary><p>There is mild to moderate pain for the first two days, controlled by the painkiller the dentist prescribes. If it gets worse after the third day, call the clinic.</p></details><details class="qa"><summary>Should someone come with me?</summary><p>For a surgical extraction, or if you are given a sedative, it is better to come with someone who can drive you back.</p></details><details class="qa"><summary>When does the gap close?</summary><p>The gum heals in 7 to 10 days and the bone underneath fills in over months. If the tooth needs replacing, we discuss the right timing after healing.</p></details></div>
       <div class="card book-card" style="margin-top:20px"><h2>Pick a day that suits you</h2><p>WhatsApp opens with the day you picked already written. Send it and we will confirm your slot.</p><div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">Call · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">WhatsApp</a></div></div>
       <div class="praise" style="margin-top:22px"><a class="chip-link" href="general.html?lang=en">General dentistry</a><a class="chip-link" href="fillings.html?lang=en">Fillings</a><a class="chip-link" href="crowns.html?lang=en">Crowns and prosthetics</a><a class="chip-link" href="sterilisation.html?lang=en">Sterilisation and hygiene</a></div>
       </div></section></main><footer class="site-footer">

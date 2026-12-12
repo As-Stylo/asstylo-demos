@@ -324,6 +324,26 @@ section{padding:34px 0}
 .stat b{display:block;font-size:24px;color:var(--teal-deep);line-height:1.2}
 .stat span{font-size:12.5px;color:var(--ink-soft)}
 
+/* photography */
+.hero-media img{width:100%;height:250px;object-fit:cover;border-radius:16px;margin-top:18px;display:block}
+@media(min-width:900px){
+  .hero-card{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+  .hero-media img{margin-top:0;height:440px;border-radius:18px}
+  .hero-card .hero-inner{max-width:none}
+}
+.wide-shot{display:block;width:100%;height:260px;object-fit:cover;border-radius:16px;margin-top:18px;border:1px solid var(--line)}
+.shot img{height:250px}
+
+/* service substance */
+.svc-sec{margin-top:22px}
+.svc-sec h3{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:6px}
+.svc-sec p{font-size:16px;line-height:1.85;color:var(--ink)}
+.faq{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.faq-h{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:10px}
+.qa{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:#fff}
+.qa summary{font-weight:700;font-size:15.5px;cursor:pointer;color:var(--ink)}
+.qa p{margin-top:8px;font-size:15px;line-height:1.8;color:var(--ink-soft)}
+
 html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>
 </head>
@@ -344,7 +364,10 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
 </header><main class="page-main"><section class="sec"><div class="wrap narrow">
       <p class="crumb"><a href="../services.html">الخدمات</a></p>
       <h1 class="page-title">التعقيم والنظافة</h1>
-      <p class="lead dark">التعقيم هو أكتر حاجة بتتكرر في تقييمات العيادة: ١٢ تقييم ذكروا التعقيم و١٠ ذكروا النظافة. الأدوات بتتعقم لكل مريض، وده بيبان في شغل اليوم العادي مش في الكلام. لو عندك سؤال عن طريقة التعقيم، اسأل في أول زيارة.</p>
+      <img class="wide-shot" src="../assets/img/wecare-5.jpg" alt="">
+      <p class="lead dark">التعقيم هو أكتر حاجة المرضى بيسألوا عنها في تقييمات العيادة، ودي تفاصيل الطريقة.</p>
+      <section class="svc-sec"><h3>الأدوات</h3><p>كل أداة بتتغسل وتتجفف الأول، وبتتغلف في كيس منفصل قبل التعقيم. الكيس بيتفتح قدام المريض في بداية الجلسة، ولو الكيس مفتوح أو مقطوع الأداة مش بتستخدم.</p></section><section class="svc-sec"><h3>التعقيم بالحرارة</h3><p>الأدوات اللي بتتحمل الحرارة بتتعقم في أوتوكلاف (بخار تحت ضغط) في أكياس مستقلة، وكل دورة ليها مؤشر بيتغير لونه لما تخلص صح.</p></section><section class="svc-sec"><h3>الأسطح والكرسي</h3><p>الكرسي والأسطح والأجهزة بتتمسح بمطهر بين كل مريض والتاني، والأغطية اللي بتتبدل بتتبدل فعلاً مش بس بتتمسح. وفي حاجات بتستخدم مرة واحدة وبترمى زي الإبر والقفازات والشاش.</p></section>
+      <div class="faq"><h3 class="faq-h">أسئلة بتتكرر</h3><details class="qa"><summary>أقدر أشوف الكيس بيتفتح؟</summary><p>أيوه، وده المتوقع. لو حابب تتأكد من مؤشر التعقيم على الكيس، اطلب من الفريق.</p></details><details class="qa"><summary>الأدوات بتتعقم في العيادة ولا بره؟</summary><p>التعقيم بيتم في العيادة بدورة مستقلة لكل مريض.</p></details><details class="qa"><summary>ده من ضمن التقييمات؟</summary><p>التعقيم والنظافة أكتر حاجة المرضى بيكتبوها في تقييمات العيادة على جوجل.</p></details></div>
       <div class="card book-card" style="margin-top:20px"><h2>اختار اليوم اللي يناسبك</h2><p>هيفتحلك واتساب برسالة جاهزة فيها اليوم اللي اخترته — ابعتلنا وإحنا نأكدلك المعاد.</p><div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">اتصل · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">واتساب</a></div></div>
       <div class="praise" style="margin-top:22px"><a class="chip-link" href="general.html">طب أسنان عام</a><a class="chip-link" href="fillings.html">حشوات</a><a class="chip-link" href="crowns.html">تركيبات</a><a class="chip-link" href="surgery.html">جراحة الفم والأسنان</a></div>
       </div></section></main><footer class="site-footer">
@@ -376,7 +399,10 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
 </header><main class="page-main"><section class="sec"><div class="wrap narrow">
       <p class="crumb"><a href="../services.html?lang=en">Services</a></p>
       <h1 class="page-title">Sterilisation and hygiene</h1>
-      <p class="lead dark">Sterilisation is the thing that comes up most in the clinic&#x27;s reviews: 12 reviews mention sterilisation and 10 mention cleanliness. Instruments are sterilised for each patient, which shows in the ordinary working day rather than in a claim. If you have a question about how it is done, ask on your first visit.</p>
+      <img class="wide-shot" src="../assets/img/wecare-5.jpg" alt="">
+      <p class="lead dark">Sterilisation is what patients ask about most in the clinic&#x27;s reviews, so here is how it is done.</p>
+      <section class="svc-sec"><h3>Instruments</h3><p>Every instrument is cleaned and dried first, then sealed in its own pouch before sterilisation. The pouch is opened in front of the patient at the start of the visit, and an instrument in an already open or torn pouch is not used.</p></section><section class="svc-sec"><h3>Heat sterilisation</h3><p>Instruments that can take heat are sterilised in an autoclave (steam under pressure) in individual pouches, and each cycle carries an indicator that changes colour when it completes properly.</p></section><section class="svc-sec"><h3>Surfaces and the chair</h3><p>The chair, surfaces and equipment are wiped with disinfectant between every patient, and disposable covers are actually changed, not just wiped. Single-use items such as needles, gloves and gauze are used once and thrown away.</p></section>
+      <div class="faq"><h3 class="faq-h">Questions patients ask</h3><details class="qa"><summary>Can I see the pouch being opened?</summary><p>Yes, and that is the expectation. If you want to check the sterilisation indicator on the pouch, ask the team.</p></details><details class="qa"><summary>Are instruments sterilised at the clinic?</summary><p>Sterilisation is done at the clinic, with a separate cycle for each patient.</p></details><details class="qa"><summary>Is this in the reviews?</summary><p>Sterilisation and cleanliness are what patients write about most in the clinic&#x27;s Google reviews.</p></details></div>
       <div class="card book-card" style="margin-top:20px"><h2>Pick a day that suits you</h2><p>WhatsApp opens with the day you picked already written. Send it and we will confirm your slot.</p><div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">Call · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">WhatsApp</a></div></div>
       <div class="praise" style="margin-top:22px"><a class="chip-link" href="general.html?lang=en">General dentistry</a><a class="chip-link" href="fillings.html?lang=en">Fillings</a><a class="chip-link" href="crowns.html?lang=en">Crowns and prosthetics</a><a class="chip-link" href="surgery.html?lang=en">Oral surgery</a></div>
       </div></section></main><footer class="site-footer">

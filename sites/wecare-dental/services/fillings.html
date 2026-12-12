@@ -324,6 +324,26 @@ section{padding:34px 0}
 .stat b{display:block;font-size:24px;color:var(--teal-deep);line-height:1.2}
 .stat span{font-size:12.5px;color:var(--ink-soft)}
 
+/* photography */
+.hero-media img{width:100%;height:250px;object-fit:cover;border-radius:16px;margin-top:18px;display:block}
+@media(min-width:900px){
+  .hero-card{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+  .hero-media img{margin-top:0;height:440px;border-radius:18px}
+  .hero-card .hero-inner{max-width:none}
+}
+.wide-shot{display:block;width:100%;height:260px;object-fit:cover;border-radius:16px;margin-top:18px;border:1px solid var(--line)}
+.shot img{height:250px}
+
+/* service substance */
+.svc-sec{margin-top:22px}
+.svc-sec h3{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:6px}
+.svc-sec p{font-size:16px;line-height:1.85;color:var(--ink)}
+.faq{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.faq-h{font-size:19px;font-weight:800;color:var(--teal-deep);margin-bottom:10px}
+.qa{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:#fff}
+.qa summary{font-weight:700;font-size:15.5px;cursor:pointer;color:var(--ink)}
+.qa p{margin-top:8px;font-size:15px;line-height:1.8;color:var(--ink-soft)}
+
 html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page="ar"]{display:none}
 </style>
 </head>
@@ -344,7 +364,10 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
 </header><main class="page-main"><section class="sec"><div class="wrap narrow">
       <p class="crumb"><a href="../services.html">الخدمات</a></p>
       <h1 class="page-title">حشوات</h1>
-      <p class="lead dark">الحشو بيشيل الجزء التالف من الضرس ويحط مكانه مادة ترميم، وبيتم في جلسة واحدة في أغلب الحالات. في تقييم على صفحة العيادة بيتكلم عن شغل الحشوات والتركيبات بالتحديد وإن الدكتور بيشرح الخطوات ببساطة. لو الحشو قديم أو واقع، الكشف بيحدد لو محتاج يتغير.</p>
+      <img class="wide-shot" src="../assets/img/wecare-6.jpg" alt="">
+      <p class="lead dark">حشو بيشيل التسوس ويرجع للضرس شكله ووظيفته، في جلسة واحدة في أغلب الحالات.</p>
+      <section class="svc-sec"><h3>الحشو إيه</h3><p>الحشو بيشيل الجزء التالف من الضرس ويحط مكانه مادة ترميم بترجع للضرس شكله ووظيفته. في أغلب الحالات بيتم في جلسة واحدة، ولو التسوس وصل للعصب بيبقى محتاج علاج عصب قبل الحشو.</p></section><section class="svc-sec"><h3>الجلسة خطوة بخطوة</h3><p>تخدير موضعي، تنظيف الجزء التالف، تعقيم المكان، وبعدها وضع الحشو على طبقات وتظبيط الإطباق في الآخر عشان تحس إن سنك طبيعي وانت بتقفل.</p></section><section class="svc-sec"><h3>بعد الحشو</h3><p>الحساسية البسيطة للحار والبارد أول يومين واردة وبتخف لوحدها. تجنب الأكل الصلب على السن في أول ٢٤ ساعة لو الحشو لسه طري، وبعد كده العناية العادية بالفرشاة والخيط.</p></section>
+      <div class="faq"><h3 class="faq-h">أسئلة بتتكرر</h3><details class="qa"><summary>الحشو بيقع بعد فترة؟</summary><p>لو الحشو قديم أو اتكسر بيتبدل. الكشف بيحدد لو محتاج تغيير قبل ما يسبب مشكلة أكبر.</p></details><details class="qa"><summary>الحشو الأبيض أحسن من المعدن؟</summary><p>الاتنين مستخدمين. الأبيض بيبان زي لون السن وبيتحط في معظم الحالات الأمامية والخلفية، والدكتور بيشرح الخيار المناسب لحالتك.</p></details><details class="qa"><summary>بتاخد وقت قد إيه؟</summary><p>جلسة واحدة، من ٣٠ لـ ٤٥ دقيقة حسب حجم الحشو.</p></details></div>
       <div class="card book-card" style="margin-top:20px"><h2>اختار اليوم اللي يناسبك</h2><p>هيفتحلك واتساب برسالة جاهزة فيها اليوم اللي اخترته — ابعتلنا وإحنا نأكدلك المعاد.</p><div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">اتصل · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">واتساب</a></div></div>
       <div class="praise" style="margin-top:22px"><a class="chip-link" href="general.html">طب أسنان عام</a><a class="chip-link" href="crowns.html">تركيبات</a><a class="chip-link" href="surgery.html">جراحة الفم والأسنان</a><a class="chip-link" href="sterilisation.html">التعقيم والنظافة</a></div>
       </div></section></main><footer class="site-footer">
@@ -376,7 +399,10 @@ html[data-lang="ar"] .page[data-page="en"], html[data-lang="en"] .page[data-page
 </header><main class="page-main"><section class="sec"><div class="wrap narrow">
       <p class="crumb"><a href="../services.html?lang=en">Services</a></p>
       <h1 class="page-title">Fillings</h1>
-      <p class="lead dark">A filling removes the decayed part of the tooth and replaces it with a restoration, usually in a single visit. One review on the clinic&#x27;s listing talks specifically about fillings and crowns, and about the dentist explaining the steps simply. If an old filling is worn or loose, the examination shows whether it needs replacing.</p>
+      <img class="wide-shot" src="../assets/img/wecare-6.jpg" alt="">
+      <p class="lead dark">A filling removes decay and gives the tooth back its shape and function, in one visit in most cases.</p>
+      <section class="svc-sec"><h3>What a filling is</h3><p>A filling removes the decayed part of a tooth and replaces it with a restoration that gives the tooth back its shape and function. Most cases are done in one visit; if the decay reached the nerve, root canal treatment comes before the filling.</p></section><section class="svc-sec"><h3>The visit, step by step</h3><p>Local anaesthetic, removal of the decayed part, cleaning and disinfecting the area, then the filling is placed in layers and the bite is adjusted at the end so the tooth feels normal when you close.</p></section><section class="svc-sec"><h3>Afterwards</h3><p>Mild sensitivity to hot and cold for a day or two is normal and settles on its own. Avoid hard food on that tooth for the first 24 hours while the filling sets, then carry on with normal brushing and flossing.</p></section>
+      <div class="faq"><h3 class="faq-h">Questions patients ask</h3><details class="qa"><summary>Do fillings come out?</summary><p>An old or cracked filling is replaced. The examination shows whether it needs changing before it causes a bigger problem.</p></details><details class="qa"><summary>Is a white filling better than metal?</summary><p>Both are used. The white one matches the tooth colour and is used in most front and back teeth, and the dentist explains which suits your case.</p></details><details class="qa"><summary>How long does it take?</summary><p>One visit, 30 to 45 minutes depending on the size of the filling.</p></details></div>
       <div class="card book-card" style="margin-top:20px"><h2>Pick a day that suits you</h2><p>WhatsApp opens with the day you picked already written. Send it and we will confirm your slot.</p><div class="cta-row"><a class="btn btn-call" href="tel:+201503080822">Call · <span dir="ltr">015 03080822</span></a><a class="btn btn-wa" href="https://wa.me/201503080822" target="_blank" rel="noopener">WhatsApp</a></div></div>
       <div class="praise" style="margin-top:22px"><a class="chip-link" href="general.html?lang=en">General dentistry</a><a class="chip-link" href="crowns.html?lang=en">Crowns and prosthetics</a><a class="chip-link" href="surgery.html?lang=en">Oral surgery</a><a class="chip-link" href="sterilisation.html?lang=en">Sterilisation and hygiene</a></div>
       </div></section></main><footer class="site-footer">
